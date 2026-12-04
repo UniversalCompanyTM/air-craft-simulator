@@ -62,7 +62,7 @@ describe('Historical aircraft registry', () => {
 
   it('derives ALL registry aircraft into flyable specs and 3D models', () => {
     // Every one of the ~123 aircraft must produce a full record + model descriptor.
-    expect(DERIVED_FLEET.length).toBeGreaterThanOrEqual(120);
+    expect(DERIVED_FLEET.length).toBe(398);
     for (const d of DERIVED_FLEET) {
       expect(d.record.id).toBeTruthy();
       expect(d.record.year).toBeGreaterThanOrEqual(1903);

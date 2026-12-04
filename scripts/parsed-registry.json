@@ -1,0 +1,2788 @@
+[
+  [
+    1903,
+    "Wright Flyer I",
+    "Powered Canard Biplane",
+    "USA",
+    "First controlled powered flight."
+  ],
+  [
+    1904,
+    "Wright Flyer II",
+    "Powered Canard Biplane",
+    "USA",
+    "First circular flights at Huffman Prairie."
+  ],
+  [
+    1905,
+    "Wright Flyer III",
+    "Powered Canard Biplane",
+    "USA",
+    "First practical airplane; 39-min flight Oct 5."
+  ],
+  [
+    1906,
+    "Zeppelin LZ 2",
+    "Rigid Dirigible Airship",
+    "Germany",
+    "Twin-engine rigid aluminum airship."
+  ],
+  [
+    1906,
+    "Santos-Dumont 14-bis",
+    "Canard Biplane",
+    "Brazil",
+    "/France First official FAI speed record (41.3 km/h)."
+  ],
+  [
+    1906,
+    "Lebaudy Patrie",
+    "Semi-Rigid Airship",
+    "France",
+    "French military semi-rigid dirigible."
+  ],
+  [
+    1907,
+    "Voisin 1907 (Delagrange No. 1)",
+    "Pusher Biplane",
+    "France",
+    "First Voisin production biplane."
+  ],
+  [
+    1907,
+    "Blériot V",
+    "Canard Monoplane",
+    "France",
+    "Early Louis Blériot monoplane hops."
+  ],
+  [
+    1907,
+    "Blériot VI Libellule Tandem-Wing",
+    "Monoplane",
+    "France",
+    "Tandem-wing experimental monoplane."
+  ],
+  [
+    1907,
+    "Nulli Secundus",
+    "Semi-Rigid Airship",
+    "UK",
+    "First powered British Army airship."
+  ],
+  [
+    1907,
+    "Breguet-Richet Gyroplane No. 1",
+    "Quad-Rotor Experimental",
+    "France",
+    "First rotary-wing craft to lift a person."
+  ],
+  [
+    1907,
+    "Blériot VII",
+    "Tractor Monoplane",
+    "France",
+    "Ancestor of modern tractor monoplanes."
+  ],
+  [
+    1907,
+    "Cornu Helicopter",
+    "Twin-Rotor Helicopter",
+    "France",
+    "First piloted vertical takeoff (tethered)."
+  ],
+  [
+    1907,
+    "AEA Cygnet",
+    "Tetrahedral Glider/Kite",
+    "Canada",
+    "/USA Alexander Graham Bell manned glider."
+  ],
+  [
+    1907,
+    "Santos-Dumont Demoiselle",
+    "Ultralight Monoplane",
+    "France",
+    "Early lightweight personal sport plane."
+  ],
+  [
+    1908,
+    "AEA Red Wing",
+    "Pusher Biplane",
+    "USA",
+    "First public powered flight demo in US."
+  ],
+  [
+    1908,
+    "AEA White Wing",
+    "Pusher Biplane",
+    "USA",
+    "Introduced hinged wingtip ailerons."
+  ],
+  [
+    1908,
+    "Roe I Biplane",
+    "Experimental",
+    "UK",
+    "Early Alliott Verdon Roe biplane trials."
+  ],
+  [
+    1908,
+    "AEA June Bug",
+    "Pusher Biplane",
+    "USA",
+    "Won Scientific American Trophy (1 km+ flight)."
+  ],
+  [
+    1908,
+    "Blériot VIII",
+    "Tractor Monoplane",
+    "France",
+    "Trailing-edge ailerons & stick/rudder bar."
+  ],
+  [
+    1908,
+    "Goupy No. 1 Triplane",
+    "Airplane",
+    "France",
+    "World's first flying triplane."
+  ],
+  [
+    1908,
+    "British Army Aeroplane No. 1",
+    "Pusher Biplane",
+    "UK",
+    "First official powered flight in UK (S. Cody)."
+  ],
+  [
+    1908,
+    "Antoinette IV",
+    "Tractor Monoplane",
+    "France",
+    "Sleek V8-powered monoplane with ailerons."
+  ],
+  [
+    1908,
+    "AEA Silver Dart",
+    "Pusher Biplane",
+    "Canada",
+    "First powered flight in Canada (Feb 1909)."
+  ],
+  [
+    1909,
+    "Blériot XI",
+    "Tractor Monoplane",
+    "France",
+    "First airplane to cross English Channel."
+  ],
+  [
+    1909,
+    "Blériot XII",
+    "High-Wing Monoplane",
+    "France",
+    "Carried three people in early passenger flight."
+  ],
+  [
+    1909,
+    "Blackburn First Monoplane",
+    "Tractor Monoplane",
+    "UK",
+    "First Robert Blackburn aircraft."
+  ],
+  [
+    1909,
+    "Roe I Triplane Tractor Triplane",
+    "Airplane",
+    "UK",
+    "First all-British triplane flight."
+  ],
+  [
+    1909,
+    "Breguet Type I",
+    "Tractor Biplane",
+    "France",
+    "Early Louis Breguet tractor biplane."
+  ],
+  [
+    1909,
+    "Wright Military Flyer",
+    "Canard Biplane",
+    "USA",
+    "First military airplane bought by US Army."
+  ],
+  [
+    1909,
+    "Grade Monoplane",
+    "High-Wing Monoplane",
+    "Germany",
+    "First successful German-built airplane."
+  ],
+  [
+    1909,
+    "Short Biplane No. 2",
+    "Pusher Biplane",
+    "UK",
+    "Won £1,000 Daily Mail circular-mile prize."
+  ],
+  [
+    1909,
+    "Nieuport 1909 Monoplane",
+    "Tractor Monoplane",
+    "France",
+    "Édouard Nieuport's first monoplane."
+  ],
+  [
+    1910,
+    "São Paulo",
+    "High-Wing Monoplane",
+    "Brazil",
+    "First aircraft built & flown in Latin America."
+  ],
+  [
+    1910,
+    "Dunne D.5 Tailless Swept",
+    "Biplane",
+    "UK",
+    "First inherently stable tailless swept wing."
+  ],
+  [
+    1910,
+    "Fabre Hydravion",
+    "Canard Floatplane",
+    "France",
+    "World's first powered seaplane takeoff."
+  ],
+  [
+    1910,
+    "Caudron Type A & Roe II",
+    "Biplane",
+    "France",
+    "/ UK Early Caudron and Avro designs."
+  ],
+  [
+    1910,
+    "Caproni Ca.1",
+    "Tractor Biplane",
+    "Italy",
+    "First aircraft manufactured entirely in Italy."
+  ],
+  [
+    1910,
+    "Vlaicu I Twin-Prop",
+    "Monoplane",
+    "Romania",
+    "Coaxial-propeller monoplane."
+  ],
+  [
+    1910,
+    "Roe III Triplane Tractor Triplane",
+    "Airplane",
+    "UK",
+    "Fitted with early wingtip ailerons."
+  ],
+  [
+    1910,
+    "Bristol Boxkite",
+    "Pusher Biplane",
+    "UK",
+    "First major British production military trainer."
+  ],
+  [
+    1910,
+    "de Havilland No. 2 & Roe IV",
+    "Biplane",
+    "UK",
+    "Early Geoffrey de Havilland & Avro craft."
+  ],
+  [
+    1910,
+    "Martin-Handasyde No. 3",
+    "Tractor Monoplane",
+    "UK",
+    "Brooklands racing monoplane."
+  ],
+  [
+    1911,
+    "Caudron Type B",
+    "Two-Seat Biplane",
+    "France",
+    "Early Caudron multi-seat biplane."
+  ],
+  [
+    1911,
+    "Avro Type D",
+    "Tractor Biplane",
+    "UK",
+    "Basis for Avro's early floatplane trials."
+  ],
+  [
+    1911,
+    "Blackburn Mercury",
+    "Tractor Monoplane",
+    "UK",
+    "Two-seat monoplane trainer."
+  ],
+  [
+    1911,
+    "Caudron-Fabre Hydroaéroplane Amphibious",
+    "Biplane",
+    "France",
+    "Early land/water biplane."
+  ],
+  [
+    1911,
+    "Voisin Canard Amphibious",
+    "Canard Biplane",
+    "France",
+    "First amphibian flown over the Seine."
+  ],
+  [
+    1911,
+    "Caudron Types C, D, M, N Biplanes /",
+    "Monoplane",
+    "France",
+    "Caudron Type C entered French Army service."
+  ],
+  [
+    1912,
+    "Short S.36 & Curtiss Flying Boat",
+    "Biplane",
+    "UK",
+    "/ USA Curtiss piloted first flying boat."
+  ],
+  [
+    1912,
+    "Royal Aircraft Factory B.E.2",
+    "Two-Seat Tractor Biplane",
+    "UK",
+    "Designed by Geoffrey de Havilland for RFC."
+  ],
+  [
+    1912,
+    "Avro 500 & Bristol-Coanda Biplane /",
+    "Monoplane",
+    "UK",
+    "Avro 500 became standard early RFC trainer."
+  ],
+  [
+    1912,
+    "Apr–May Short S.41, S.45 & Avro Type F Floatplane /",
+    "Enclosed Monoplane",
+    "UK",
+    "Avro Type F: first enclosed-cabin monoplane."
+  ],
+  [
+    1912,
+    "Avro Type G & Tubavion Enclosed",
+    "Biplane",
+    "UK",
+    "/ France Tubavion: first all-metal aircraft."
+  ],
+  [
+    1912,
+    "Deperdussin Monocoque & S-6-B",
+    "Racing Monoplane",
+    "France",
+    "/ Russia Monocoque hit 169.7 km/h."
+  ],
+  [
+    1913,
+    "Avro 501 Tractor",
+    "Floatplane",
+    "UK",
+    "Early Royal Navy seaplane."
+  ],
+  [
+    1913,
+    "Sikorsky Russky Vityaz Four-Engine",
+    "Biplane",
+    "Russia",
+    "World's first four-engine fixed-wing aircraft."
+  ],
+  [
+    1913,
+    "Bristol T.B.8",
+    "Two-Seat Tractor Biplane",
+    "UK",
+    "Early reconnaissance and light bomber biplane."
+  ],
+  [
+    1913,
+    "Avro 504",
+    "Two-Seat Biplane",
+    "UK",
+    "Iconic WWI trainer (8,900+ built)."
+  ],
+  [
+    1913,
+    "Sopwith Tabloid Compact",
+    "Biplane",
+    "UK",
+    "High-speed scout and Schneider Trophy winner."
+  ],
+  [
+    1913,
+    "Sikorsky Ilya Muromets Four-Engine Heavy",
+    "Airliner",
+    "Russia",
+    "First multi-engine cabin with lavatory."
+  ],
+  [
+    1913,
+    "Caudron G.3, FBA Type A, Grigorovich M-1",
+    "Biplane",
+    "France",
+    "/ Russia WWI trainers & flying boats."
+  ],
+  [
+    1914,
+    "Benoist XIV",
+    "Biplane Flying Boat Airliner",
+    "USA",
+    "First scheduled commercial airline service."
+  ],
+  [
+    1914,
+    "Bristol Scout",
+    "Single-Seat Biplane Scout",
+    "UK",
+    "Early fast scout; 374 built."
+  ],
+  [
+    1914,
+    "Aviatik B.I & Maurice Farman S.11 Reconnaissance",
+    "Biplane",
+    "Germany",
+    "/ France Early WWI observation biplanes."
+  ],
+  [
+    1914,
+    "Nieuport 10 & Caudron Type J/O",
+    "Two-Seat Biplane",
+    "France",
+    "Sesquiplane scout & naval floatplane."
+  ],
+  [
+    1915,
+    "Airco DH.1 & Gotha G.I",
+    "Pusher Fighter",
+    "UK",
+    "/ Germany Early DH pusher & Gotha twin bomber."
+  ],
+  [
+    1915,
+    "Caudron G.4 Twin-Engine",
+    "Biplane",
+    "France",
+    "First twin-engine bomber over Alps."
+  ],
+  [
+    1915,
+    "Zeppelin-Staaken V.G.O.I",
+    "Giant Multi-Engine Bomber",
+    "Germany",
+    "Massive 42m-span heavy bomber prototype."
+  ],
+  [
+    1915,
+    "SPAD S.A-2 & Siemens-Schuckert R.I",
+    "Pusher Fighter",
+    "France",
+    "/ Germany Early warplane prototypes."
+  ],
+  [
+    1915,
+    "Fokker E.I Eindecker",
+    "Synchronized-Gun Monoplane",
+    "Germany",
+    "First true fighter with interrupter gear."
+  ],
+  [
+    1915,
+    "Nieuport 11 Bébé & Nieuport 12",
+    "Sesquiplane Fighter",
+    "France",
+    "Ended the \"Fokker Scourge\" over Verdun."
+  ],
+  [
+    1915,
+    "Sopwith 1½ Strutter Two-Seat Multi-Role",
+    "Biplane",
+    "UK",
+    "First British aircraft with synchronized gun."
+  ],
+  [
+    1916,
+    "Grigorovich M-9",
+    "Biplane Flying Boat",
+    "Russia",
+    "First flying boat to perform a loop. Triplane Fighter Synchronized Scout All-Metal Cantilever"
+  ],
+  [
+    1916,
+    "Junkers J.1 Blechesel All-Metal Cantilever",
+    "Monoplane",
+    "Germany",
+    "World's first practical all-metal airplane."
+  ],
+  [
+    1916,
+    "Nieuport 17",
+    "Sesquiplane Fighter",
+    "France",
+    "Iconic WWI allied ace fighter."
+  ],
+  [
+    1916,
+    "Sopwith Pup",
+    "Single-Seat Biplane Fighter",
+    "UK",
+    "Praised for docile, agile handling."
+  ],
+  [
+    1916,
+    "Sopwith Triplane",
+    "Triplane Fighter",
+    "UK",
+    "Inspired Germany's Fokker Dr.I triplane."
+  ],
+  [
+    1916,
+    "Boeing Model 1 (B & W) Two-Seat",
+    "Floatplane",
+    "USA",
+    "First aircraft built by William Boeing."
+  ],
+  [
+    1916,
+    "SPAD S.VII & Gotha G.II",
+    "Inline Fighter",
+    "France",
+    "/ Germany High-speed V8 fighter & bomber."
+  ],
+  [
+    1916,
+    "Breguet 14 Two-Seat",
+    "Bomber",
+    "France",
+    "Extensive duralumin frame; 7,800+ built."
+  ],
+  [
+    1916,
+    "Royal Aircraft Factory S.E.5",
+    "Single-Seat Biplane Fighter",
+    "UK",
+    "Fast, stable premier British WWI fighter."
+  ],
+  [
+    1916,
+    "Albatros D.III & Gotha G.IV",
+    "Fighter",
+    "Germany",
+    "D.III dominated \"Bloody April\" 1917."
+  ],
+  [
+    1917,
+    "Nieuport 28",
+    "Single-Seat Biplane Fighter",
+    "France",
+    "First fighter flown by USAS in combat."
+  ],
+  [
+    1917,
+    "Fokker Dr.I Dreidecker",
+    "Triplane Fighter",
+    "Germany",
+    "Cantilevered triplane flown by Richthofen. Triplane Fighter Synchronized Scout All-Metal Cantilever"
+  ],
+  [
+    1917,
+    "Sopwith Camel & Bristol F.2B Single / Two-Seat",
+    "Fighter",
+    "UK",
+    "Camel scored 1,294 victories, highest of WWI."
+  ],
+  [
+    1917,
+    "SPAD S.XIII & Handley Page O/400",
+    "Fighter",
+    "France",
+    "/ UK SPAD XIII: 8,472 built (most of WWI)."
+  ],
+  [
+    1917,
+    "Vickers Vimy & Gotha G.V",
+    "Twin-Engine Heavy Bomber",
+    "UK",
+    "/ Germany Vimy made 1st nonstop Atlantic crossing (1919)."
+  ],
+  [
+    1918,
+    "Fokker D.VII Cantilever",
+    "Biplane",
+    "Germany",
+    "Surrendered by name in 1918 Armistice."
+  ],
+  [
+    1918,
+    "Fokker D.VIII, Junkers D.I, Handley Parasol / All-Metal / 4-Engine",
+    "Airplane",
+    "Germany",
+    "/ UK Late-war technical milestones."
+  ],
+  [
+    1918,
+    "Kettering Bug Gyro-Guided Aerial Torpedo",
+    "Airplane",
+    "USA",
+    "Early unmanned expendable drone biplane."
+  ],
+  [
+    1919,
+    "Farman F.60 Goliath Converted Twin-Prop",
+    "Airliner",
+    "France",
+    "Carried 12–14 passengers London–Paris."
+  ],
+  [
+    1919,
+    "Mar–Apr de Havilland DH.16 & B.A.T. F.K.26 Purpose-Built",
+    "Cabin Airliner",
+    "UK",
+    "F.K.26: first plane designed purely as airliner."
+  ],
+  [
+    1919,
+    "Vickers Vimy Commercial",
+    "Twin-Engine Airliner",
+    "UK",
+    "First twin-engine British commercial airliner."
+  ],
+  [
+    1919,
+    "Junkers F 13 All-Metal Low-Wing",
+    "Airliner",
+    "Germany",
+    "Corrugated duralumin skin; 300+ built."
+  ],
+  [
+    1919,
+    "Fokker F.II High-Wing",
+    "Cabin Airliner",
+    "Netherlands",
+    "First in Fokker's classic airliner line. Triplane Fighter Synchronized Scout All-Metal Cantilever"
+  ],
+  [
+    1920,
+    "Cierva C.1 & Airco DH.18",
+    "Autogyro",
+    "Spain",
+    "/ UK C.1 proved rotor autorotation on ground."
+  ],
+  [
+    1921,
+    "Caproni Ca.60, Douglas Cloudster, Douglas DT Triplane Boat /",
+    "Biplane",
+    "Italy",
+    "/ USA Cloudster: first Douglas aircraft."
+  ],
+  [
+    1921,
+    "Dornier Komet, PT-1 Trusty, Hannover Vampyr",
+    "Airliner",
+    "Germany",
+    "/ USA Vampyr launched modern soaring."
+  ],
+  [
+    1922,
+    "Vought VE-7SF & Junkers A 20",
+    "Carrier Fighter",
+    "USA",
+    "/ Germany VE-7SF made first US carrier takeoff."
+  ],
+  [
+    1923,
+    "Cierva C.4",
+    "Autogyro",
+    "Spain",
+    "First successful stable rotary-wing flight."
+  ],
+  [
+    1923,
+    "Jan–Jun Curtiss XPW-8, Mitsubishi B1M, Boeing XPW-9",
+    "Fighter",
+    "USA",
+    "/ Japan Early post-war military designs."
+  ],
+  [
+    1923,
+    "Jul–Oct de Havilland DH.50, Polikarpov I-1, USS Shenandoah",
+    "Airliner",
+    "UK",
+    "/ USSR / USA ZR-1: first US rigid airship."
+  ],
+  [
+    1924,
+    "Douglas World Cruiser & Fokker F.VII",
+    "Floatplane",
+    "USA",
+    "/ Netherlands DWC completed 1st round-world flight."
+  ],
+  [
+    1924,
+    "Tupolev ANT-2 All-Metal",
+    "High-Wing Monoplane",
+    "USSR",
+    "First Soviet all-metal corrugated aircraft."
+  ],
+  [
+    1925,
+    "Jan–Mar Fairey Fox, DH.60 Moth, Supermarine Southampton",
+    "Bomber",
+    "UK",
+    "DH.60 Moth launched private light aviation."
+  ],
+  [
+    1925,
+    "Jul–Dec Boeing 40, Supermarine S.4, Curtiss R3C-1 & P-1",
+    "Mailplane",
+    "USA",
+    "/ UK Schneider Trophy & airmail pioneers. Triplane Fighter Synchronized Scout All-Metal Cantilever"
+  ],
+  [
+    1926,
+    "11, 1926 Ford Trimotor (4-AT / 5-AT)",
+    "Trimotor All-Metal Airliner",
+    "USA",
+    "199 built; corrugated aluminum-alloy skin (\"Tin Goose\"), three radial engines, pioneered US commercial passenger routes."
+  ],
+  [
+    1927,
+    "20, 1927 Ryan NYP \"Spirit of St. Louis\" Long-Range Single-Engine",
+    "Monoplane",
+    "USA",
+    "Completed first solo nonstop transatlantic flight (New York–Paris, 3,610 mi in 33 hr 29 min) piloted by Charles Lindbergh."
+  ],
+  [
+    1927,
+    "4, 1927 Lockheed Vega",
+    "Cantilever High-Wing",
+    "USA",
+    "131 built; Jack Northrop moulded spruce monocoque fuselage; flown by Amelia Earhart (1932) & Wiley Post (1933 world solo)."
+  ],
+  [
+    1928,
+    "25, 1928 Sikorsky S-38 Twin-Engine Sesquiplane",
+    "Amphibian",
+    "USA",
+    "101 built; 10-seat amphibious flying boat; enabled Pan American Airways expansion across the Caribbean and South America."
+  ],
+  [
+    1928,
+    "7, 1928 Curtiss Robin High-Wing",
+    "Cabin Touring Monoplane",
+    "USA",
+    "769 built; 3-seat steel-tube and wood cabin monoplane; set early endurance refueling records and civil touring benchmarks."
+  ],
+  [
+    1929,
+    "12, 1929 Dornier Do X 12-Engine Giant Flying Boat Dornier (",
+    "Airplane",
+    "Germany",
+    "/ CH) 3 built at Altenrhein; 56-tonne MTOW, 47.8 m wingspan, 12 engines in 6 push-pull nacelles; carried 169 people in Oct 1929."
+  ],
+  [
+    1930,
+    "13, 1930 Junkers Ju 52 (1m / 3m)",
+    "Corrugated Metal Airliner",
+    "Germany",
+    "4,845 built; single-engine in 1930, 3m trimotor Mar 7, 1932; corrugated duralumin skin, European airline & military mainstay."
+  ],
+  [
+    1931,
+    "13, 1931 Boeing Model 215 / B-9 All-Metal",
+    "Monoplane Bomber",
+    "USA",
+    "First Boeing monoplane bomber; twin-engine streamlined design that outpaced contemporary biplane pursuit fighters."
+  ],
+  [
+    1931,
+    "26, 1931 de Havilland DH.82 Tiger Moth Biplane Primary",
+    "Trainer",
+    "UK",
+    "8,868 built; Geoffrey de Havilland design; primary RAF and British Commonwealth flight trainer through WWII."
+  ],
+  [
+    1932,
+    "20, 1932 Boeing P-26 Peashooter",
+    "All-Metal Pursuit Fighter",
+    "USA",
+    "First all-metal production monoplane fighter for the US Army Air Corps; open cockpit with external wire wing bracing. Douglas DC-3 Twin Elliptical-Wing Fighter Pressurized Stratoliner"
+  ],
+  [
+    1932,
+    "1932 Northrop Gamma Stressed-Skin Mail",
+    "Monoplane",
+    "USA",
+    "Cantilever stressed-skin aluminum monoplane; pioneered multicellular wing structure for high-speed mail and record flights."
+  ],
+  [
+    1933,
+    "8, 1933 Boeing 247 Twin-Engine Modern",
+    "Airliner",
+    "USA",
+    "First modern all-metal low-wing twin-engine airliner (10 passengers, retractable gear, P&W Wasp radial engines)."
+  ],
+  [
+    1933,
+    "22, 1933 Tupolev ANT-25 Long-Range Record",
+    "Monoplane",
+    "USSR",
+    "34 m high-aspect-ratio wing; 7,200+ km range; set 1937 Moscow–North Pole–USA transpolar non-stop distance records."
+  ],
+  [
+    1933,
+    "30, 1933 Polikarpov I-16 Cantilever",
+    "Monoplane",
+    "USSR",
+    "10,292 built; world's first low-wing cantilever fighter with retractable landing gear to reach operational squadron service."
+  ],
+  [
+    1934,
+    "11, 1934 Douglas DC-2 14-Passenger Twin",
+    "Airliner",
+    "USA",
+    "192 built; stressed-skin tapered wing & variable-pitch props; KLM DC-2 finished 2nd overall in 1934 MacRobertson Air Race."
+  ],
+  [
+    1934,
+    "8, 1934 de Havilland DH.88 Comet Twin-Engine Long-Range",
+    "Racer",
+    "UK",
+    "5 built; stressed-skin wood monoplane, retractable gear; G-ACSS won 1934 England–Australia MacRobertson Race (70h 54m)."
+  ],
+  [
+    1935,
+    "24, 1935 Heinkel He 111 Airliner /",
+    "Medium Bomber",
+    "Germany",
+    "6,508 built; initially unveiled as civil airliner; elliptical wing and signature glazed nose."
+  ],
+  [
+    1935,
+    "28, 1935 Boeing B-17 Flying Fortress Four-Engine Heavy",
+    "Bomber",
+    "USA",
+    "12,731 built; high-altitude strategic bomber with turbosupercharged radial engines."
+  ],
+  [
+    1935,
+    "1935 Messerschmitt Bf 109 Single-Seat",
+    "Interceptor",
+    "Germany",
+    "~34,000 built; most-produced fighter aircraft in history; inverted-V12 inline engine. Douglas DC-3 Twin Elliptical-Wing Fighter Pressurized Stratoliner"
+  ],
+  [
+    1935,
+    "6, 1935 Hawker Hurricane Single-Seat",
+    "Fighter",
+    "UK",
+    "14,583 built; Rolls-Royce Merlin powerplant; accounted for majority of RAF victories in 1940."
+  ],
+  [
+    1935,
+    "17, 1935 Douglas DC-3",
+    "Twin-Engine Airliner",
+    "USA",
+    "~16,000 built (incl. C-47); 207 mph cruise, 21–32 passengers; made commercial air travel profitable."
+  ],
+  [
+    1936,
+    "5, 1936 Supermarine Spitfire",
+    "Elliptical-Wing Fighter",
+    "UK",
+    "20,351+ built; R.J. Mitchell thin elliptical wing with flush rivets; only UK fighter built all WWII."
+  ],
+  [
+    1936,
+    "26, 1936 Focke-Wulf Fw 61",
+    "Twin-Rotor Helicopter",
+    "Germany",
+    "2 built; first successful, practical, fully controllable helicopter; twin counter-rotating rotors."
+  ],
+  [
+    1936,
+    "3, 1936 Short Empire",
+    "4-Engine Flying Boat",
+    "UK",
+    "42 built; Imperial Airways long-haul mail and passenger flying boat (UK–Australia & South Africa)."
+  ],
+  [
+    1937,
+    "29, 1937 Lockheed 14 Super Electra",
+    "14-Seat Twin Transport",
+    "USA",
+    "354 built; high-speed twin transport used in Howard Hughes's 1938 round-the-world record flight."
+  ],
+  [
+    1938,
+    "1938 (proto 1937) Piper J-3 Cub Tandem Light",
+    "Trainer",
+    "USA",
+    "19,888 US-built; welded steel-tube & fabric high-wing trainer; Civilian Pilot Training Program icon."
+  ],
+  [
+    1938,
+    "7, 1938 Boeing 314 Clipper",
+    "Transoceanic Flying Boat",
+    "USA",
+    "12 built; 74-passenger long-range flying boat; inaugurated Pan Am scheduled transatlantic service."
+  ],
+  [
+    1938,
+    "31, 1938 Boeing 307 Stratoliner Pressurized 4-Engine",
+    "Airliner",
+    "USA",
+    "10 built; first pressurized-cabin commercial airliner in revenue service (220 mph at 20,000 ft). Douglas DC-3 Twin Elliptical-Wing Fighter Pressurized Stratoliner"
+  ],
+  [
+    1939,
+    "Mitsubishi A6M Zero",
+    "Carrier Fighter",
+    "Japan",
+    "Long-range, agile naval fighter that dominated early Pacific air combat."
+  ],
+  [
+    1939,
+    "Heinkel He 178",
+    "Experimental Turbojet",
+    "Germany",
+    "World's first aircraft to fly under turbojet propulsion (HeS 3 engine)."
+  ],
+  [
+    1939,
+    "Vought-Sikorsky VS-300",
+    "Experimental",
+    "USA",
+    "Pioneered the single main rotor + vertical tail-rotor layout."
+  ],
+  [
+    1940,
+    "Vought F4U Corsair",
+    "Carrier Fighter",
+    "USA",
+    "Inverted gull-wing fighter serving across WWII and Korea."
+  ],
+  [
+    1940,
+    "North American P-51 Mustang",
+    "Long-Range Escort Fighter",
+    "USA",
+    "Laminar-flow wing & Merlin engine; premier WWII bomber escort."
+  ],
+  [
+    1940,
+    "de Havilland Mosquito Wooden Multi-Role de Havilland",
+    "Airplane",
+    "UK",
+    "Lightweight wooden airframe outpacing fighters in recon and bombing."
+  ],
+  [
+    1941,
+    "Avro Lancaster Heavy",
+    "Bomber",
+    "UK",
+    "Four-engine RAF night strategic bomber; 7,377 built."
+  ],
+  [
+    1941,
+    "Gloster E.28/39",
+    "Experimental Turbojet",
+    "UK",
+    "Britain's first turbojet aircraft, testing Frank Whittle's W.1 engine."
+  ],
+  [
+    1941,
+    "Airspeed Horsa Troop Assault",
+    "Glider",
+    "UK",
+    "Wooden military glider carrying up to 30 equipped troops."
+  ],
+  [
+    1942,
+    "Sikorsky R-4 Light",
+    "Helicopter",
+    "USA",
+    "World's first mass-produced helicopter operated by USAAF, USN & RAF."
+  ],
+  [
+    1942,
+    "Messerschmitt Me 262 Jet",
+    "Fighter-Bomber",
+    "Germany",
+    "First operational jet fighter in history (Jumo 004 turbojets). P-51 Escort Fighter Me 262 Turbojet VS-300 / R-4 Helicopter"
+  ],
+  [
+    1942,
+    "Boeing B-29 Superfortress",
+    "Pressurized Heavy Bomber",
+    "USA",
+    "Pressurized crew cabins and remote-controlled turrets; 3,970 built."
+  ],
+  [
+    1943,
+    "Lockheed Constellation Pressurized",
+    "Airliner",
+    "USA",
+    "Triple-tail pressurized airliner flying above weather on long-haul routes."
+  ],
+  [
+    1943,
+    "Gloster Meteor Twin-",
+    "Jet Fighter",
+    "UK",
+    "Only Allied jet aircraft to fly operational combat sorties in WWII."
+  ],
+  [
+    1943,
+    "Arado Ar 234 Blitz Jet Recon /",
+    "Bomber",
+    "Germany",
+    "World's first operational turbojet bomber and high-speed recon plane."
+  ],
+  [
+    1944,
+    "Lockheed P-80 Shooting Star",
+    "Jet Fighter",
+    "USA",
+    "First USAAF operational jet fighter, developed in 143 days."
+  ],
+  [
+    1944,
+    "Grumman F8F Bearcat",
+    "Carrier Fighter",
+    "USA",
+    "Grumman's final piston fighter; later set piston speed records."
+  ],
+  [
+    1944,
+    "Boeing C-97 Stratofreighter",
+    "Heavy Military Transport",
+    "USA",
+    "Double-deck cargo transport derived from B-29; Berlin Airlift veteran."
+  ],
+  [
+    1945,
+    "de Havilland Dove",
+    "Short-Haul Airliner",
+    "UK",
+    "All-metal twin feeder airliner; major postwar British civil success."
+  ],
+  [
+    1945,
+    "Bell 47 Light",
+    "Utility Helicopter",
+    "USA",
+    "First helicopter certified for civilian use (Mar 1946); 5,600+ built."
+  ],
+  [
+    1945,
+    "Beechcraft Bonanza Civil Utility / GA Beechcraft",
+    "Airplane",
+    "USA",
+    "Iconic V-tail/straight-tail light plane; longest continuous production. P-51 Escort Fighter Me 262 Turbojet VS-300 / R-4 Helicopter"
+  ],
+  [
+    1946,
+    "Bell X-1",
+    "Supersonic Rocket Plane",
+    "USA",
+    "First piloted aircraft to exceed Mach 1 in level flight (Oct 14, 1947)."
+  ],
+  [
+    1946,
+    "Northrop YB-35 Flying-Wing",
+    "Bomber",
+    "USA",
+    "Tailless flying-wing heavy bomber prototype pioneering wing-only flight."
+  ],
+  [
+    1946,
+    "Convair B-36 Peacemaker Strategic",
+    "Bomber",
+    "USA",
+    "Largest mass-produced piston-engined bomber; intercontinental range."
+  ],
+  [
+    1947,
+    "North American F-86 Sabre Swept-Wing",
+    "Jet Fighter",
+    "USA",
+    "America's first swept-wing fighter; Korean War MiG-15 rival."
+  ],
+  [
+    1947,
+    "Hughes H-4 Hercules Giant Flying Boat Hughes Aircraft",
+    "Airplane",
+    "USA",
+    "Largest seaplane ever built (laminated birch); flew once in 1947."
+  ],
+  [
+    1947,
+    "Mikoyan-Gurevich MiG-15 Swept-Wing",
+    "Jet Fighter",
+    "USSR",
+    "Transonic swept-wing jet fighter; over 13,000 built."
+  ],
+  [
+    1948,
+    "Vickers Viscount",
+    "Turboprop Airliner",
+    "UK",
+    "World's first turboprop-powered commercial airliner."
+  ],
+  [
+    1948,
+    "Saab 29 Tunnan Swept-Wing",
+    "Jet Fighter",
+    "Sweden",
+    "First Western European postwar swept-wing fighter in production."
+  ],
+  [
+    1948,
+    "Beechcraft T-34 Mentor Military",
+    "Trainer",
+    "USA",
+    "Bonanza-derived primary military trainer serving 70+ years."
+  ],
+  [
+    1949,
+    "English Electric Canberra Jet",
+    "Medium Bomber",
+    "UK",
+    "First RAF jet bomber; first jet to fly nonstop across the Atlantic."
+  ],
+  [
+    1949,
+    "de Havilland Comet",
+    "Commercial Jet Airliner",
+    "UK",
+    "World's first production commercial jetliner (BOAC 1952)."
+  ],
+  [
+    1949,
+    "Sikorsky H-19 Chickasaw",
+    "Utility Helicopter",
+    "USA",
+    "Nose-mounted radial engine driving overhead rotor for CG stability. Commercial Jetliner Swept-Wing Bomber/Jet Turbine Helicopter"
+  ],
+  [
+    1950,
+    "Mikoyan-Gurevich MiG-17",
+    "Transonic Jet Fighter",
+    "USSR",
+    "Evolved MiG-15 with greater agility; served through Vietnam War."
+  ],
+  [
+    1950,
+    "de Havilland Heron",
+    "Short-Haul Airliner",
+    "UK",
+    "Four-engined feeder airliner for regional and austere airfields."
+  ],
+  [
+    1950,
+    "Blackburn Beverley",
+    "Heavy Military Transport",
+    "UK",
+    "Britain's second-largest landplane at first flight; RAF heavy lift."
+  ],
+  [
+    1951,
+    "Vickers Valiant",
+    "Strategic Jet Bomber",
+    "UK",
+    "First of the RAF V-bombers to enter service."
+  ],
+  [
+    1951,
+    "Hawker Hunter",
+    "Transonic Jet Fighter",
+    "UK",
+    "Swept-wing Avon-powered fighter; 1953 world airspeed record."
+  ],
+  [
+    1951,
+    "DHC-3 Otter",
+    "STOL Utility Bush Plane",
+    "Canada",
+    "Rugged one-ton STOL bush plane for remote operations."
+  ],
+  [
+    1952,
+    "Piasecki H-21",
+    "Tandem-Rotor Helicopter",
+    "USA",
+    "Tandem-rotor 'flying banana' built for Arctic rescue."
+  ],
+  [
+    1952,
+    "Boeing B-52 Stratofortress",
+    "Strategic Heavy Bomber",
+    "USA",
+    "8-engine swept-wing jet bomber serving 70+ years in USAF."
+  ],
+  [
+    1952,
+    "Bristol Britannia",
+    "Turboprop Airliner",
+    "UK",
+    "Long-range transoceanic turboprop airliner."
+  ],
+  [
+    1953,
+    "Cessna 310",
+    "Twin-Engine GA",
+    "USA",
+    "Sleek light twin with wingtip tanks; 5,400+ built."
+  ],
+  [
+    1953,
+    "Douglas DC-7",
+    "Piston Airliner",
+    "USA",
+    "Douglas's final major piston-powered passenger airliner. Commercial Jetliner Swept-Wing Bomber/Jet Turbine Helicopter"
+  ],
+  [
+    1953,
+    "North American F-100 Super Sabre Supersonic",
+    "Jet Fighter",
+    "USA",
+    "First USAF fighter capable of supersonic speed in level flight."
+  ],
+  [
+    1954,
+    "Sikorsky H-34",
+    "Utility / ASW Helicopter",
+    "USA",
+    "Piston utility helicopter operated by 25 countries."
+  ],
+  [
+    1954,
+    "Boeing 367-80",
+    "Prototype Jet / Tanker",
+    "USA",
+    "'Dash 80' demonstrator spawning KC-135 and Boeing 707."
+  ],
+  [
+    1954,
+    "Lockheed C-130 Hercules",
+    "Turboprop Airlifter",
+    "USA",
+    "4-engine tactical transport in continuous production since 1954."
+  ],
+  [
+    1955,
+    "Aérospatiale Alouette II",
+    "Turbine Light Helicopter",
+    "France",
+    "World's first production helicopter powered by a gas turbine."
+  ],
+  [
+    1955,
+    "Sud Aviation Caravelle",
+    "Rear-Engine Jet Airliner",
+    "France",
+    "Pioneered aft-mounted turbojets and clean wings."
+  ],
+  [
+    1955,
+    "Cessna 172 Skyhawk",
+    "General Aviation / Trainer",
+    "USA",
+    "44,000+ built; most-produced aircraft in aviation history."
+  ],
+  [
+    1956,
+    "Bell UH-1 Iroquois",
+    "Turbine Utility Helicopter",
+    "USA",
+    "First US military turbine helicopter; 16,000+ 'Huey' family built."
+  ],
+  [
+    1956,
+    "Convair B-58 Hustler Mach 2 Strategic",
+    "Bomber",
+    "USA",
+    "Delta-wing bomber; first operational Mach 2 strategic bomber."
+  ],
+  [
+    1956,
+    "Dassault Mirage III Supersonic",
+    "Interceptor",
+    "France",
+    "First Western European combat aircraft to exceed Mach 2."
+  ],
+  [
+    1957,
+    "Fairey Rotodyne Compound Gyroplane Fairey",
+    "Airplane",
+    "UK",
+    "Tip-jet rotor VTOL transitioning to wing-mounted turboprops. Commercial Jetliner Swept-Wing Bomber/Jet Turbine Helicopter"
+  ],
+  [
+    1957,
+    "Tupolev Tu-114",
+    "Turboprop Airliner",
+    "USSR",
+    "Fastest propeller-driven aircraft since 1960; swept wings."
+  ],
+  [
+    1957,
+    "Boeing 707",
+    "Commercial Jet Airliner",
+    "USA",
+    "Swept-wing quadjet launching mass intercontinental jet travel."
+  ],
+  [
+    1958,
+    "Avro",
+    "Airplane",
+    "Canada",
+    "CF-105 Arrow Supersonic Interceptor Avro Canada Mach 2-class delta-wing interceptor reaching Mach 1.9 in tests."
+  ],
+  [
+    1958,
+    "McDonnell Douglas F-4 Phantom II Supersonic",
+    "Fighter-Bomber",
+    "USA",
+    "Mach 2.2+ twinjet; most-produced US supersonic military jet."
+  ],
+  [
+    1958,
+    "Douglas DC-8 Long-Range",
+    "Jet Airliner",
+    "USA",
+    "4-engine narrow-body jetliner competing with the Boeing 707."
+  ],
+  [
+    1959,
+    "Sikorsky SH-3 Sea King ASW /",
+    "Utility Helicopter",
+    "USA",
+    "Twin-turboshaft amphibious helicopter setting FAI speed records."
+  ],
+  [
+    1959,
+    "Northrop T-38 Talon Supersonic Jet",
+    "Trainer",
+    "USA",
+    "World's first and most-produced supersonic trainer (60+ years)."
+  ],
+  [
+    1959,
+    "North American X-15 Hypersonic Rocket Plane North American",
+    "Airplane",
+    "USA",
+    "Set unbroken crewed powered speed record of Mach 6.7."
+  ],
+  [
+    1960,
+    "Piper PA-28 Cherokee",
+    "General Aviation / Trainer",
+    "USA",
+    "Low-wing all-metal light aircraft; 32,700+ built."
+  ],
+  [
+    1960,
+    "SZD-24 Foka Competition Sailplane SZD",
+    "Airplane",
+    "Poland",
+    "Standard-Class glider with semi-reclined cockpit."
+  ],
+  [
+    1960,
+    "Hawker Siddeley P.1127",
+    "Experimental",
+    "UK",
+    "Vectored-thrust prototype evolving into the Harrier jump jet. Commercial Jetliner Swept-Wing Bomber/Jet Turbine Helicopter"
+  ],
+  [
+    1961,
+    "Tupolev Tu-128 Heavy Fighter-",
+    "Interceptor",
+    "USSR",
+    "World's largest operational fighter-interceptor."
+  ],
+  [
+    1961,
+    "Mil Mi-8 Transport",
+    "Helicopter",
+    "USSR",
+    "World's most-produced helicopter with over 17,000 built."
+  ],
+  [
+    1961,
+    "Boeing CH-47 Chinook Heavy-Lift",
+    "Helicopter",
+    "USA",
+    "Tandem-rotor heavy-lift helicopter without tail rotor."
+  ],
+  [
+    1962,
+    "HS-121 Trident Tri",
+    "Jet Airliner",
+    "UK",
+    "Pioneered automatic blind landing in scheduled service."
+  ],
+  [
+    1962,
+    "Lockheed A-12 Mach 3+",
+    "Recon",
+    "USA",
+    "CIA titanium Mach 3+ precursor to the SR-71 Blackbird."
+  ],
+  [
+    1962,
+    "Vickers VC10 Long-Range",
+    "Airliner",
+    "UK",
+    "Rear-engined quadjet holding 41-year subsonic Atlantic record."
+  ],
+  [
+    1963,
+    "Boeing 727 Tri",
+    "Jet Airliner",
+    "USA",
+    "S-duct center engine & airstairs for shorter regional runways."
+  ],
+  [
+    1963,
+    "Learjet 23 Light",
+    "Business Jet",
+    "USA",
+    "6–8 seat twinjet launching the modern business jet market."
+  ],
+  [
+    1963,
+    "Lockheed C-141 Starlifter Strategic",
+    "Airlifter",
+    "USA",
+    "4-engine jet cargo transport serving USAF for 40+ years."
+  ],
+  [
+    1964,
+    "North American XB-70 Valkyrie Mach 3",
+    "Bomber",
+    "USA",
+    "6-engine Mach 3 bomber with drooping wingtips for compression lift."
+  ],
+  [
+    1964,
+    "General Dynamics F-111 Swing-Wing Strike Jet General Dynamics",
+    "Airplane",
+    "USA",
+    "Pioneered production variable-sweep wings and terrain- following radar. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1964,
+    "Lockheed SR-71 Blackbird",
+    "Mach 3.2+ Recon Jet",
+    "USA",
+    "Titanium strategic recon jet cruising at Mach 3.2 & 85,000 ft."
+  ],
+  [
+    1965,
+    "Douglas DC-9 Narrow-Body",
+    "Airliner",
+    "USA",
+    "Rear-engine T-tail twinjet built for 5,000-foot runways."
+  ],
+  [
+    1965,
+    "Antonov An-22 Antei Heavy Turboprop",
+    "Transport",
+    "USSR",
+    "Largest turboprop-powered aircraft ever built; contra- rotating props."
+  ],
+  [
+    1965,
+    "Bell AH-1 Cobra Attack",
+    "Helicopter",
+    "USA",
+    "Established the narrow tandem-cockpit gunship configuration."
+  ],
+  [
+    1966,
+    "Grumman Gulfstream II",
+    "Business Jet",
+    "USA",
+    "First business jet to complete a nonstop transatlantic flight (1968)."
+  ],
+  [
+    1966,
+    "Yakovlev Yak-40 Regional Trijet Yakovlev",
+    "Airplane",
+    "USSR",
+    "Straight-wing trijet engineered for unpaved grass airfields."
+  ],
+  [
+    1966,
+    "Dassault Mirage F1 Multirole",
+    "Fighter",
+    "France",
+    "High-mounted swept wing replacing delta for shorter runways."
+  ],
+  [
+    1967,
+    "Saab 37 Viggen Canard-Delta",
+    "Fighter",
+    "Sweden",
+    "First quantity-produced canard combat jet with digital computer."
+  ],
+  [
+    1967,
+    "Boeing 737 Narrow-Body",
+    "Airliner",
+    "USA",
+    "12,772+ built; most-produced commercial jetliner family."
+  ],
+  [
+    1967,
+    "Mikoyan-Gurevich MiG-23 Swing-Wing",
+    "Fighter",
+    "USSR",
+    "First Soviet fighter with look-down/shoot-down radar."
+  ],
+  [
+    1968,
+    "Lockheed C-5 Galaxy Strategic",
+    "Airlifter",
+    "USA",
+    "Kneeling 28-wheel gear, upward-opening nose & rear cargo ramp. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1968,
+    "Tupolev Tu-154 Narrow-Body Trijet Tupolev",
+    "Airplane",
+    "USSR",
+    "High-speed trijet operating from gravel and Arctic airfields."
+  ],
+  [
+    1968,
+    "Tupolev Tu-144",
+    "Supersonic Airliner",
+    "USSR",
+    "World's first commercial supersonic transport to fly."
+  ],
+  [
+    1969,
+    "Boeing 747",
+    "Wide-Body Quadjet",
+    "USA",
+    "First twin-aisle 'Jumbo Jet' with upper-deck hump & JT9D turbofans."
+  ],
+  [
+    1969,
+    "Concorde",
+    "Supersonic Airliner",
+    "FR",
+    "/UK) Mach 2.04 delta-wing airliner; transatlantic service 1976–2003."
+  ],
+  [
+    1969,
+    "Mil Mi-24 Attack / Troop",
+    "Helicopter",
+    "USSR",
+    "Armored gunship combining weapon stub wings with troop cabin."
+  ],
+  [
+    1970,
+    "McDonnell Douglas DC-10 Wide-Body Trijet McDonnell Douglas",
+    "Airplane",
+    "USA",
+    "Long-range widebody trijet with tail-mounted center turbofan."
+  ],
+  [
+    1970,
+    "Lockheed L-1011 TriStar Wide-Body Trijet Lockheed",
+    "Airplane",
+    "USA",
+    "RB211-powered trijet; first widebody certified for autoland."
+  ],
+  [
+    1970,
+    "Grumman F-14 Tomcat Carrier Swing-Wing",
+    "Fighter",
+    "USA",
+    "Twin-tail variable-sweep naval interceptor with AWG-9 radar."
+  ],
+  [
+    1971,
+    "Ilyushin Il-76 Strategic",
+    "Airlifter",
+    "USSR",
+    "High-wing 4-turbofan freighter for unpaved remote airstrips."
+  ],
+  [
+    1971,
+    "Schempp-Hirth Nimbus-2 Open-Class Sailplane Schempp-Hirth (W.",
+    "Airplane",
+    "Germany",
+    ") 20.3 m competition glider winning 1972 & 1974 World Championships."
+  ],
+  [
+    1971,
+    "Dassault Mercure Narrow-Body",
+    "Airliner",
+    "France",
+    "Equipped with all-weather landing system for Air Inter routes. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1972,
+    "Fairchild Republic A-10 Close Air Support Jet Fairchild Republic",
+    "Airplane",
+    "USA",
+    "Armored subsonic attack jet built around 30 mm GAU-8 cannon."
+  ],
+  [
+    1972,
+    "McDonnell Douglas F-15 Eagle Air Superiority",
+    "Fighter",
+    "USA",
+    "Achieved 104+ air-to-air victories with zero combat losses."
+  ],
+  [
+    1972,
+    "Airbus A300",
+    "Twin-Engine Widebody",
+    "Europe",
+    "World's first twin-engine wide-body commercial airliner."
+  ],
+  [
+    1973,
+    "Sikorsky S-69 (XH-59) Compound",
+    "Helicopter",
+    "USA",
+    "Coaxial Advancing Blade Concept (ABC) high-speed demonstrator."
+  ],
+  [
+    1973,
+    "Learjet 35",
+    "Business Jet",
+    "USA",
+    "Twin-turbofan jet with tip tanks; best-selling Learjet model."
+  ],
+  [
+    1973,
+    "Dassault/Dornier Alpha Jet Light Attack /",
+    "Trainer",
+    "FR/DE",
+    "Franco-German twin-jet tandem trainer; ~500 built."
+  ],
+  [
+    1974,
+    "General Dynamics F-16 Multirole",
+    "Fighter",
+    "USA",
+    "Pioneered relaxed static stability & fly-by-wire in combat jets."
+  ],
+  [
+    1974,
+    "Panavia Tornado Swing-Wing Combat Jet Panavia (",
+    "Airplane",
+    "UK",
+    "/DE/IT) Tri-national twin-engine low-altitude penetrating strike jet."
+  ],
+  [
+    1974,
+    "Sikorsky UH-60 Black Hawk",
+    "Utility Helicopter",
+    "USA",
+    "Twin-turboshaft tactical transport sized to fit inside a C- 130."
+  ],
+  [
+    1975,
+    "Sukhoi Su-25 Close Air Support Jet Sukhoi",
+    "Airplane",
+    "USSR",
+    "Armored twin-engine subsonic ground-attack aircraft."
+  ],
+  [
+    1975,
+    "DHC-7 Dash 7 STOL Regional",
+    "Airliner",
+    "Canada",
+    "4-turboprop regional airliner for steep mountain/urban approaches. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1975,
+    "Hughes/Boeing AH-64 Apache Attack",
+    "Helicopter",
+    "USA",
+    "Tandem-cockpit gunship with night sensors, 30 mm gun & Hellfires."
+  ],
+  [
+    1976,
+    "Bell 222 Light Twin",
+    "Helicopter",
+    "USA",
+    "First US light commercial twin-turbine helicopter with retractable gear."
+  ],
+  [
+    1976,
+    "Dassault Falcon 50 Trijet",
+    "Business Jet",
+    "France",
+    "First civilian aircraft certified with supercritical wings."
+  ],
+  [
+    1976,
+    "Ilyushin Il-86 Wide-Body",
+    "Airliner",
+    "USSR",
+    "First Soviet widebody airliner with lower-deck airstairs."
+  ],
+  [
+    1977,
+    "Sikorsky S-76 Commercial Utility Heli Sikorsky",
+    "Airplane",
+    "USA",
+    "Designed for offshore-oil and executive transport markets."
+  ],
+  [
+    1977,
+    "Sukhoi Su-27 Air Superiority",
+    "Fighter",
+    "USSR",
+    "Long-range supermaneuverable 4th-gen fighter countering the F-15."
+  ],
+  [
+    1977,
+    "Mikoyan MiG-29 Tactical",
+    "Fighter",
+    "USSR",
+    "Twin-engine 4th-gen fighter countering Western F-15 and F-16."
+  ],
+  [
+    1978,
+    "Dassault Mirage 2000 Delta-Wing",
+    "Fighter",
+    "France",
+    "4th-gen delta fighter with digital fly-by-wire & Doppler radar."
+  ],
+  [
+    1978,
+    "Bombardier Challenger 600 Wide-Cabin",
+    "Business Jet",
+    "Canada",
+    "Supercritical-wing business jet spawning the CRJ airliner family."
+  ],
+  [
+    1978,
+    "McDonnell Douglas F/A-18 Carrier Multirole",
+    "Fighter",
+    "USA",
+    "First US Navy jet with a digital multiplexing avionics bus."
+  ],
+  [
+    1979,
+    "Cessna Citation III Midsize",
+    "Business Jet",
+    "USA",
+    "Clean-sheet T-tail swept-wing jet with stand-up cabin. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1979,
+    "McDonnell Douglas MD-80 Narrow-Body",
+    "Airliner",
+    "USA",
+    "Stretched DC-9 with 28% larger wing & JT8D-200 turbofans."
+  ],
+  [
+    1979,
+    "Sikorsky SH-60 Seahawk Maritime Patrol Heli Sikorsky",
+    "Airplane",
+    "USA",
+    "Navalized UH-60 derivative for ASW and shipboard operations."
+  ],
+  [
+    1980,
+    "McDonnell Douglas KC-10 Tanker / Cargo McDonnell Douglas",
+    "Airplane",
+    "USA",
+    "DC-10-30 derivative for simultaneous boom/drogue refueling."
+  ],
+  [
+    1980,
+    "Rolladen-Schneider LS4 Standard-Class Sailplane Rolladen-Schneider",
+    "Airplane",
+    "DE",
+    "Swept top 6 places at the 1983 World Gliding Championships."
+  ],
+  [
+    1980,
+    "Embraer EMB 312 Tucano Turboprop",
+    "Trainer",
+    "Brazil",
+    "Tandem turboprop trainer establishing Embraer globally."
+  ],
+  [
+    1981,
+    "Lockheed F-117 Nighthawk Stealth Attack Jet Lockheed",
+    "Airplane",
+    "USA",
+    "World's first operational faceted stealth combat aircraft."
+  ],
+  [
+    1981,
+    "British Aerospace 146 Regional Quadjet British Aerospace",
+    "Airplane",
+    "UK",
+    "High-wing 'Whisperjet' for steep approaches into city airports."
+  ],
+  [
+    1981,
+    "Boeing 767 Wide-Body Twinjet Boeing",
+    "Airplane",
+    "USA",
+    "Boeing's first widebody twinjet; pioneered ETOPS ocean crossings."
+  ],
+  [
+    1982,
+    "Boeing 757",
+    "Narrow-Body Twinjet",
+    "USA",
+    "High-powered narrowbody sharing 767 two-crew glass cockpit."
+  ],
+  [
+    1982,
+    "Airbus A310 Wide-Body Twinjet Airbus",
+    "Airplane",
+    "Europe",
+    "Shortened long-range A300 introducing Airbus glass cockpit."
+  ],
+  [
+    1982,
+    "Antonov An-124 Ruslan Heavy Strategic",
+    "Airlifter",
+    "USSR",
+    "Largest military transport aircraft in active service. Widebody Superjumbo Supersonic Delta SST Composite Twin Widebody"
+  ],
+  [
+    1983,
+    "Saab 340 Regional Turboprop Saab / Fairchild",
+    "Airplane",
+    "SE",
+    "Twin-turboprop commuter airliner with active cabin noise control."
+  ],
+  [
+    1983,
+    "Embraer EMB 120 Brasilia Regional Turboprop Embraer",
+    "Airplane",
+    "Brazil",
+    "30-seat commuter turboprop forming the basis for the ERJ family."
+  ],
+  [
+    1983,
+    "Agusta A129 Mangusta Attack",
+    "Helicopter",
+    "Italy",
+    "First attack helicopter designed and produced wholly in Europe."
+  ],
+  [
+    1984,
+    "Boeing 737-300 Narrowbody",
+    "Airliner",
+    "USA",
+    "Launch variant of 737 Classic with CFM56 engines & EFIS."
+  ],
+  [
+    1984,
+    "Rutan Voyager Composite",
+    "Record Plane",
+    "USA",
+    "Completed first nonstop, non-refueled flight around the world (1986)."
+  ],
+  [
+    1984,
+    "ATR 42 Regional Turboprop ATR (",
+    "Airplane",
+    "France",
+    "/ Italy) High-wing 42-seat twin turboprop spawning the stretched ATR 72."
+  ],
+  [
+    1985,
+    "Antonov An-71 AEW&C Radar Plane Antonov",
+    "Airplane",
+    "USSR",
+    "Soviet airborne early warning aircraft based on An-72 airframe."
+  ],
+  [
+    1985,
+    "Kawasaki T-4 Jet",
+    "Trainer",
+    "Japan",
+    "Subsonic twin-jet trainer flown by Blue Impulse aerobatic team."
+  ],
+  [
+    1985,
+    "Fokker 50 Regional Turboprop Fokker",
+    "Airplane",
+    "Netherlands",
+    "Modernized F27 with 6-blade composite props & glass cockpit."
+  ],
+  [
+    1986,
+    "Dassault Rafale (A) Multirole",
+    "Fighter",
+    "France",
+    "Twin-engine canard-delta demonstrator for France's omnirole fighter."
+  ],
+  [
+    1986,
+    "Piaggio P.180 Avanti Executive Turboprop Piaggio",
+    "Airplane",
+    "Italy",
+    "Three-surface pusher turboprop; fastest propeller aircraft."
+  ],
+  [
+    1986,
+    "Fokker 100",
+    "Regional Jet",
+    "Netherlands",
+    "Stretched Rolls-Royce Tay-powered regional jet (up to 109 seats)."
+  ],
+  [
+    1987,
+    "Airbus A320",
+    "Fly-By-Wire Narrowbody",
+    "Europe",
+    "First airliner with digital fly-by-wire & sidesticks. B-2 Flying Wing V-22 Tiltrotor An-225 / A330 / A340"
+  ],
+  [
+    1987,
+    "McDonnell Douglas MD-88 Narrowbody",
+    "Airliner",
+    "USA",
+    "Final MD-80 derivative with EFIS glass cockpit."
+  ],
+  [
+    1987,
+    "AgustaWestland AW101 Medium-Lift",
+    "Helicopter",
+    "IT",
+    "/UK) 3-engine naval/utility helicopter for ASW, SAR & transport."
+  ],
+  [
+    1988,
+    "Boeing 747-400 Widebody",
+    "Airliner",
+    "USA",
+    "Added 6-ft winglets, 2-crew glass cockpit & extended range."
+  ],
+  [
+    1988,
+    "ATR 72 Regional Turboprop ATR (",
+    "Airplane",
+    "France",
+    "/ Italy) Stretched 72-seat ATR 42 with PW100-series turboprops."
+  ],
+  [
+    1988,
+    "Antonov An-225 Mriya Outsize Cargo Freighter Antonov",
+    "Airplane",
+    "USSR",
+    "6-engine strategic airlifter; heaviest aircraft ever built."
+  ],
+  [
+    1989,
+    "Tupolev Tu-204 Narrowbody",
+    "Airliner",
+    "USSR",
+    "/Russia) Twin-engine medium-range jet replacing the Tu-154 trijet."
+  ],
+  [
+    1989,
+    "Bell-Boeing V-22 Osprey",
+    "Military Tiltrotor",
+    "USA",
+    "World's first production tiltrotor combining VTOL & turboprop cruise."
+  ],
+  [
+    1989,
+    "Northrop B-2 Spirit Stealth Strategic",
+    "Bomber",
+    "USA",
+    "Flying-wing low-observable bomber penetrating dense air defenses."
+  ],
+  [
+    1990,
+    "McDonnell Douglas MD-11",
+    "Widebody",
+    "USA",
+    "Largest trijet ever built; winglets & 2-crew glass cockpit."
+  ],
+  [
+    1990,
+    "Northrop YF-23 Stealth",
+    "Fighter",
+    "USA",
+    "Black Widow II ATF finalist with V-tails & buried exhausts."
+  ],
+  [
+    1990,
+    "Lockheed YF-22 Stealth",
+    "Fighter",
+    "USA",
+    "Winning ATF demonstrator that evolved into the F-22 Raptor."
+  ],
+  [
+    1991,
+    "Bombardier CRJ100",
+    "Regional Jet",
+    "Canada",
+    "Challenger-derived 50-seat jet launching the regional jet era."
+  ],
+  [
+    1991,
+    "Airbus A340 (A340-300)",
+    "Widebody",
+    "Europe",
+    "4-engine long-range airliner bypassing early ETOPS limits."
+  ],
+  [
+    1991,
+    "Boeing C-17 Globemaster III",
+    "Strategic Airlifter",
+    "USA",
+    "4-engine transport carrying heavy cargo into short austere strips."
+  ],
+  [
+    1992,
+    "Saab 2000 Regional Turboprop Saab AB",
+    "Airplane",
+    "Sweden",
+    "High-speed 50–58 seat turboprop cruising up to 685 km/h."
+  ],
+  [
+    1992,
+    "HAL Dhruv",
+    "Utility Helicopter",
+    "India",
+    "Indigenous twin-engine utility helicopter for civil & military roles."
+  ],
+  [
+    1992,
+    "Airbus A330 (A330-300)",
+    "Widebody",
+    "Europe",
+    "Twin-engine widebody sharing fly-by-wire commonality with A340."
+  ],
+  [
+    1993,
+    "Airbus A321 Narrowbody",
+    "Airliner",
+    "Europe",
+    "Stretched A320 derivative; first Airbus assembled in Hamburg."
+  ],
+  [
+    1993,
+    "Fokker 70",
+    "Regional Jet",
+    "Netherlands",
+    "Shortened 70–85 seat derivative of the Fokker 100."
+  ],
+  [
+    1993,
+    "Cessna Citation X Transonic",
+    "Business Jet",
+    "USA",
+    "37-deg swept supercritical wing; 1996 Collier Trophy winner."
+  ],
+  [
+    1994,
+    "Euro",
+    "Fighter",
+    "Europe",
+    "4-nation supersonic multirole fighter (UK, DE, IT, ES)."
+  ],
+  [
+    1994,
+    "Boeing 777",
+    "Widebody",
+    "USA",
+    "World's largest twinjet; certified 180-min ETOPS at entry."
+  ],
+  [
+    1994,
+    "General Atomics MQ-1 Predator MALE",
+    "UAV",
+    "USA",
+    "Medium-altitude long-endurance remotely piloted aircraft."
+  ],
+  [
+    1995,
+    "Embraer ERJ 145",
+    "Regional Jet",
+    "Brazil",
+    "50-seat rear-engined jet propelling Embraer into commercial jets."
+  ],
+  [
+    1995,
+    "Gulfstream V Long-Range",
+    "Business Jet",
+    "USA",
+    "6,500 nmi range at 51,000 ft; also USAF C-37A. B-2 Flying Wing V-22 Tiltrotor An-225 / A330 / A340"
+  ],
+  [
+    1995,
+    "Learjet 45",
+    "Business Jet",
+    "USA",
+    "First clean-sheet Learjet since Model 23, built to FAR Part 25."
+  ],
+  [
+    1996,
+    "Boeing-Sikorsky RAH-66 Stealth Scout",
+    "Helicopter",
+    "USA",
+    "Faceted stealth armed reconnaissance helicopter prototype."
+  ],
+  [
+    1996,
+    "Cessna Citation Excel Midsize",
+    "Business Jet",
+    "USA",
+    "Stand-up cabin with unswept supercritical wing; 1,000+ delivered."
+  ],
+  [
+    1996,
+    "Bombardier Global Express Ultra-Long",
+    "Business Jet",
+    "Canada",
+    "Large-cabin long-range jet with supercritical wing & BR710s."
+  ],
+  [
+    1997,
+    "Boeing 737-700 (737NG) Narrowbody",
+    "Airliner",
+    "USA",
+    "First 737 Next Generation model with new wing & CFM56-7B."
+  ],
+  [
+    1997,
+    "Lockheed Martin F-22 Raptor",
+    "5th-Gen Stealth Fighter",
+    "USA",
+    "Supercruise, thrust vectoring & internal weapons bays."
+  ],
+  [
+    1997,
+    "Antonov An-140 Regional Turboprop Antonov",
+    "Airplane",
+    "Ukraine",
+    "52-seat turboprop designed for unprepared airstrips."
+  ],
+  [
+    1998,
+    "Bombardier Dash 8 Q400 Regional Turboprop Bombardier",
+    "Airplane",
+    "Canada",
+    "70–78 seat high-speed turboprop with active noise suppression."
+  ],
+  [
+    1998,
+    "Northrop Grumman RQ-4 HALE",
+    "Recon",
+    "USA",
+    "High-altitude long-endurance Global Hawk surveillance drone."
+  ],
+  [
+    1998,
+    "Boeing 717 (717-200) Narrowbody",
+    "Airliner",
+    "USA",
+    "100-seat short-range twinjet powered by BR715 turbofans."
+  ],
+  [
+    1999,
+    "Bombardier CRJ700",
+    "Regional Jet",
+    "Canada",
+    "Stretched 70-seat regional jet launching CRJ700/900/1000 family."
+  ],
+  [
+    1999,
+    "Boeing 767-400ER Widebody",
+    "Airliner",
+    "USA",
+    "Stretched 767 with raked wingtips and updated flight deck."
+  ],
+  [
+    2000,
+    "Boeing 737-900 Narrowbody",
+    "Airliner",
+    "USA",
+    "Longest initial 737NG variant, later refined into 737- 900ER."
+  ],
+  [
+    2000,
+    "Boeing X-32 Stealth JSF Demonstrator Boeing",
+    "Airplane",
+    "USA",
+    "Delta-wing Joint Strike Fighter concept demonstrator. B-2 Flying Wing V-22 Tiltrotor An-225 / A330 / A340"
+  ],
+  [
+    2000,
+    "Lockheed Martin X-35 Stealth JSF Winner Lockheed Martin",
+    "Airplane",
+    "USA",
+    "Shaft-driven lift fan STOVL demonstrator; became F-35."
+  ],
+  [
+    2001,
+    "General Atomics MQ-9 Reaper MALE UCAV General Atomics",
+    "Airplane",
+    "USA",
+    "Turboprop-powered evolution of MQ-1 with 15x ordnance payload."
+  ],
+  [
+    2001,
+    "AgustaWestland AW139 Medium",
+    "Utility Helicopter",
+    "IT",
+    "/UK) 15-seat twin-engine helicopter; global offshore/SAR success."
+  ],
+  [
+    2001,
+    "Airbus A340-600",
+    "Widebody",
+    "Europe",
+    "Stretched high-capacity A340 powered by four Trent 500s."
+  ],
+  [
+    2002,
+    "Airbus A318 Narrowbody",
+    "Airliner",
+    "Europe",
+    "Smallest A320 family member; certified for London City steep approaches."
+  ],
+  [
+    2002,
+    "Embraer E170",
+    "Regional Jet",
+    "Brazil",
+    "Inaugural prototype of the four-abreast Embraer E-Jet family."
+  ],
+  [
+    2002,
+    "Diamond DA42 Twin Star Composite Light Twin Diamond Aircraft",
+    "Airplane",
+    "Austria",
+    "First diesel-powered fixed-wing plane to cross North Atlantic nonstop."
+  ],
+  [
+    2003,
+    "Boeing 777-300ER",
+    "Widebody",
+    "USA",
+    "Extended-range GE90-115B flagship transoceanic widebody."
+  ],
+  [
+    2003,
+    "Leonardo AW609 Civil Tiltrotor Bell / Leonardo",
+    "Airplane",
+    "US/IT",
+    "Twin-engine pressurized civil tiltrotor combining VTOL & cruise."
+  ],
+  [
+    2003,
+    "SpaceShipOne Suborbital Spaceplane Scaled Composites",
+    "Airplane",
+    "USA",
+    "Hybrid-rocket spaceplane winning the $10M Ansari X Prize (2004)."
+  ],
+  [
+    2004,
+    "Embraer E190 Regional / Mainline Jet Embraer",
+    "Airplane",
+    "Brazil",
+    "100-seat E-Jet widely adopted by mainline and regional airlines."
+  ],
+  [
+    2004,
+    "NASA X-43A Hypersonic Scramjet",
+    "UAV",
+    "USA",
+    "Unmanned scramjet testbed reaching Mach 7 (and Mach 9.6 in Nov 2004)."
+  ],
+  [
+    2004,
+    "Antonov An-148",
+    "Regional Jet",
+    "Ukraine",
+    "High-wing 68–85 seat twinjet built for rough-field regional routes. B-2 Flying Wing V-22 Tiltrotor An-225 / A330 / A340"
+  ],
+  [
+    2005,
+    "Boeing 777-200LR Widebody",
+    "Airliner",
+    "USA",
+    "World's longest-range commercial airliner at flight test debut."
+  ],
+  [
+    2005,
+    "Airbus A380 Double-Deck",
+    "Widebody",
+    "Europe",
+    "Largest passenger airliner ever built (up to 853 certified seats)."
+  ],
+  [
+    2005,
+    "Dassault Falcon 7X Intercontinental Trijet Dassault",
+    "Airplane",
+    "France",
+    "First fly-by-wire large-cabin business jet (5,950 nmi range)."
+  ],
+  [
+    2006,
+    "Boeing EA-18G Growler Electronic-Warfare Jet Boeing",
+    "Airplane",
+    "USA",
+    "Carrier-based airborne electronic attack Super Hornet variant."
+  ],
+  [
+    2006,
+    "Boeing 737-900ER Narrowbody",
+    "Airliner",
+    "USA",
+    "Extended-range 737NG variant competing with the Airbus A321."
+  ],
+  [
+    2006,
+    "Lockheed Martin F-35A",
+    "5th-Gen Stealth Fighter",
+    "USA",
+    "F-35A maiden flight launching global CTOL/STOVL/CV fighter family."
+  ],
+  [
+    2007,
+    "Bell 429 GlobalRanger Light Twin",
+    "Helicopter",
+    "US/CA/KR",
+    "Single-pilot IFR twin-engine EMS and utility helicopter."
+  ],
+  [
+    2007,
+    "Northrop Grumman E-2D Carrier AEW&C Aircraft Northrop Grumman",
+    "Airplane",
+    "USA",
+    "Advanced Hawkeye featuring AESA radar for carrier battle groups."
+  ],
+  [
+    2007,
+    "Embraer Lineage 1000 Ultra-Large",
+    "Business Jet",
+    "Brazil",
+    "E190-derived five-zone executive jet with lower-deck fuel tanks."
+  ],
+  [
+    2008,
+    "Sukhoi Superjet 100",
+    "Regional Jet",
+    "Russia",
+    "Fly-by-wire 87–98 seat twinjet powered by SaM146 engines."
+  ],
+  [
+    2008,
+    "Sikorsky X2 Compound",
+    "Helicopter",
+    "USA",
+    "Rigid coaxial rotors + rear pusher prop for high forward speed. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ],
+  [
+    2008,
+    "COMAC C909 (ARJ21)",
+    "Regional Jet",
+    "China",
+    "China's first domestically produced twin-engine regional jet."
+  ],
+  [
+    2009,
+    "Gulfstream G650 Ultra-Long",
+    "Business Jet",
+    "USA",
+    "Fly-by-wire business jet reaching Mach 0.925 max operating speed."
+  ],
+  [
+    2009,
+    "Airbus A400M Atlas",
+    "Turboprop Airlifter",
+    "Europe",
+    "4-engine rough-strip tactical/strategic airlifter & tanker."
+  ],
+  [
+    2009,
+    "Boeing 787 Dreamliner Composite",
+    "Widebody",
+    "USA",
+    "First airliner built primarily of carbon-fiber composites."
+  ],
+  [
+    2010,
+    "Sukhoi Su-57",
+    "5th-Gen Stealth Fighter",
+    "Russia",
+    "Russia's first operational stealth combat aircraft (T-50 prototype)."
+  ],
+  [
+    2010,
+    "Boeing 747-8 Freighter",
+    "Widebody",
+    "USA",
+    "Stretched GEnx-2B-powered evolution of the 747 for heavy cargo."
+  ],
+  [
+    2010,
+    "Boeing X-51 Waverider Hypersonic Scramjet",
+    "UAV",
+    "USA",
+    "Air-launched scramjet sustaining powered flight above Mach 5."
+  ],
+  [
+    2011,
+    "Chengdu J-20",
+    "5th-Gen Stealth Fighter",
+    "China",
+    "Twin-engine stealth air superiority fighter."
+  ],
+  [
+    2011,
+    "Northrop Grumman X-47B Carrier Stealth UCAV Northrop Grumman",
+    "Airplane",
+    "USA",
+    "Tailless flying wing proving autonomous carrier launches & landings."
+  ],
+  [
+    2011,
+    "Boeing 747-8 Intercontinental Widebody",
+    "Airliner",
+    "USA",
+    "Passenger 747-8 featuring lengthened upper deck & raked wingtips."
+  ],
+  [
+    2012,
+    "Boeing Phantom Eye Liquid-Hydrogen HALE",
+    "UAV",
+    "USA",
+    "Autonomous high-altitude demonstrator burning liquid hydrogen. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ],
+  [
+    2012,
+    "Shenyang FC-31",
+    "5th-Gen Stealth Fighter",
+    "China",
+    "Medium twin-engine stealth fighter prototype."
+  ],
+  [
+    2012,
+    "Dassault nEUROn Stealth UCAV Demonstrator Dassault",
+    "Airplane",
+    "Europe",
+    "Pan-European flying-wing stealth combat drone demonstrator."
+  ],
+  [
+    2013,
+    "Xi'an Y-20 Kunpeng Strategic",
+    "Airlifter",
+    "China",
+    "China's heavy 4-engine military transport with 3D- printed parts."
+  ],
+  [
+    2013,
+    "Airbus A350 XWB Composite",
+    "Widebody",
+    "Europe",
+    "Carbon-fiber widebody powered by Rolls-Royce Trent XWB engines."
+  ],
+  [
+    2013,
+    "Airbus A220 (CS100)",
+    "Narrowbody Airliner",
+    "Europe",
+    "Clean-sheet geared-turbofan single-aisle jetliner."
+  ],
+  [
+    2014,
+    "Airbus E-Fan Electric Prototype",
+    "Trainer",
+    "France",
+    "Composite two-seat twin-motor lithium-ion electric trainer."
+  ],
+  [
+    2014,
+    "Airbus A320neo Narrowbody",
+    "Airliner",
+    "Europe",
+    "LEAP/PW1000G re-engined single-aisle with 15–20% lower fuel burn."
+  ],
+  [
+    2014,
+    "Bell 505 Jet Ranger X Light",
+    "Utility Helicopter",
+    "USA",
+    "/ Canada) Modernized JetRanger with flat-floor cabin & Garmin G1000H."
+  ],
+  [
+    2015,
+    "Embraer C-390 Millennium Twin-Jet",
+    "Airlifter",
+    "Brazil",
+    "Heaviest Embraer aircraft; jet-speed tactical transport & tanker."
+  ],
+  [
+    2015,
+    "Sikorsky S-97 Raider High-Speed Compound Heli Sikorsky",
+    "Airplane",
+    "USA",
+    "Rigid coaxial rotor + pusher prop armed scout demonstrator."
+  ],
+  [
+    2015,
+    "Airbus Helicopters H160 Medium",
+    "Utility Helicopter",
+    "FR",
+    "Blue Edge noise-reducing blades & canted fenestron tail rotor. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ],
+  [
+    2016,
+    "Boeing 737 MAX Narrowbody",
+    "Airliner",
+    "USA",
+    "4th-gen 737 with CFM LEAP-1B engines & split-tip winglets."
+  ],
+  [
+    2016,
+    "Airbus A321neo Single-Aisle",
+    "Airliner",
+    "Europe",
+    "Longest A320neo variant (up to 244 seats, 20% fuel savings)."
+  ],
+  [
+    2016,
+    "Embraer E190-E2",
+    "Regional Jet",
+    "Brazil",
+    "First E-Jet E2 family jet with geared turbofans & high-AR wing."
+  ],
+  [
+    2017,
+    "COMAC C919 Narrowbody",
+    "Airliner",
+    "China",
+    "China's 158–168 seat narrowbody powered by CFM LEAP-1C."
+  ],
+  [
+    2017,
+    "Yakovlev MC-21 Single-Aisle",
+    "Airliner",
+    "Russia",
+    "Russian single-aisle twinjet with composite wings."
+  ],
+  [
+    2017,
+    "Bell V-280 Valor Assault Tiltrotor Bell",
+    "Airplane",
+    "USA",
+    "Selected by US Army to replace UH-60 Black Hawk under FLRAA."
+  ],
+  [
+    2018,
+    "Airbus A³ Vahana Autonomous e",
+    "VTOL",
+    "USA",
+    "8-propeller tilt-wing electric VTOL urban air mobility testbed."
+  ],
+  [
+    2018,
+    "Airbus BelugaXL Outsize Freighter Airbus",
+    "Airplane",
+    "Europe",
+    "A330-200F-derived transporter for complete aircraft sections."
+  ],
+  [
+    2018,
+    "Airbus A330-800 Widebody",
+    "Airliner",
+    "Europe",
+    "Shorter-fuselage A330neo variant powered by Trent 7000s."
+  ],
+  [
+    2019,
+    "Sikorsky-Boeing SB-1 Defiant Coaxial Compound Heli Sikorsky / Boeing",
+    "Airplane",
+    "USA",
+    "Twin coaxial main rotors + rear pusher propulsor demonstrator."
+  ],
+  [
+    2019,
+    "Stratolaunch 'Roc' Twin-Fuselage Carrier Scaled Composites",
+    "Airplane",
+    "USA",
+    "385-ft wingspan (longest ever flown) for air-launching hypersonics. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ],
+  [
+    2019,
+    "Boeing MQ-25 Stingray Carrier Tanker",
+    "UAV",
+    "USA",
+    "Uncrewed jet tanker extending US Navy carrier fighter range."
+  ],
+  [
+    2020,
+    "Boeing 777X",
+    "Widebody",
+    "USA",
+    "World's largest twinjet; folding composite wingtips & GE9X engines."
+  ],
+  [
+    2020,
+    "Gulfstream G700 Ultra-Long",
+    "Business Jet",
+    "USA",
+    "Pearl 700-powered flagship with 7,750 nmi range & 5- zone cabin."
+  ],
+  [
+    2020,
+    "Cessna 408 SkyCourier Twin-Turboprop Utility Cessna",
+    "Airplane",
+    "USA",
+    "Clean-sheet high-wing utility turboprop built with FedEx."
+  ],
+  [
+    2021,
+    "Boeing MQ-28 Ghost Bat Stealth Loyal Wingman Boeing",
+    "Airplane",
+    "Australia",
+    "AI-enabled uncrewed combat aircraft for crewed- uncrewed teaming."
+  ],
+  [
+    2021,
+    "Dassault Falcon 6X Long-Range",
+    "Business Jet",
+    "France",
+    "PW812D-powered jet with widest purpose-built business cabin."
+  ],
+  [
+    2021,
+    "Boeing 737 MAX 10 Narrowbody",
+    "Airliner",
+    "USA",
+    "Largest 737 MAX (up to 230 seats) with telescoping main gear."
+  ],
+  [
+    2022,
+    "Airbus A321XLR Extra-Long Narrowbody Airbus",
+    "Airplane",
+    "Europe",
+    "4,700 nmi single-aisle jet with rear center fuel tank."
+  ],
+  [
+    2022,
+    "Eviation Alice All-Electric Commuter Eviation (",
+    "Airplane",
+    "Israel",
+    "/USA) 9-passenger 95% composite battery-electric commuter aircraft."
+  ],
+  [
+    2022,
+    "Bayraktar Kızılelma Jet Unmanned",
+    "Fighter",
+    "Turkey",
+    "Low-observable AI-enabled carrier-capable unmanned fighter."
+  ],
+  [
+    2023,
+    "Bayraktar TB3 Carrier MALE UCAV Baykar",
+    "Airplane",
+    "Turkey",
+    "Folding-wing UCAV for short-deck amphibious assault ships. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ],
+  [
+    2023,
+    "Northrop Grumman B-21 Raider",
+    "6th-Gen Stealth Bomber",
+    "USA",
+    "Nuclear-capable flying-wing stealth strategic bomber."
+  ],
+  [
+    2023,
+    "TAI Anka-3 Stealth Flying-Wing UCAV TAI",
+    "Airplane",
+    "Turkey",
+    "Tailless jet stealth drone with internal weapons bays."
+  ],
+  [
+    2024,
+    "TAI TF Kaan",
+    "5th-Gen Stealth Fighter",
+    "Turkey",
+    "Twin-engine indigenous Turkish stealth air superiority fighter."
+  ],
+  [
+    2024,
+    "Boom XB-1 'Baby Boom' Supersonic Demonstrator Boom",
+    "Airplane",
+    "USA",
+    "Composite trijet demonstrator; broke sound barrier Jan 28, 2025."
+  ],
+  [
+    2024,
+    "Chengdu J-36 6th-Gen Stealth Prototype Chengdu",
+    "Airplane",
+    "China",
+    "Trijet tailless diamond-double-delta stealth test aircraft."
+  ],
+  [
+    2025,
+    "Lockheed Martin X-59 QueSST",
+    "Quiet Supersonic",
+    "USA",
+    "Shaped for quiet 'sonic thump'; reached Mach 1.1 Jun 5, 2026."
+  ],
+  [
+    2025,
+    "Anduril YFQ-44 Fury Loyal Wingman UCAV Anduril",
+    "Airplane",
+    "USA",
+    "USAF Increment I Collaborative Combat Aircraft (CCA) winner."
+  ],
+  [
+    2025,
+    "Eve Air Mobility eVTOL",
+    "Electric VTOL",
+    "Brazil",
+    "Full-scale 8-lifter-rotor eVTOL completing inaugural hover flight."
+  ],
+  [
+    2026,
+    "Heart Aerospace X1 Electric Regional Demo Heart Aerospace (",
+    "Airplane",
+    "SE",
+    "/US) World's largest battery-electric aircraft (32.3 m wingspan)."
+  ],
+  [
+    2026,
+    "Airbus A350F Composite",
+    "Widebody",
+    "Europe",
+    "70%+ advanced materials freighter hauling 111 tonnes."
+  ],
+  [
+    2026,
+    "Northrop Grumman YFQ-48 Loyal Wingman UCAV Northrop / Scaled",
+    "Airplane",
+    "USA",
+    "Talon Blue autonomous maiden flight for USAF CCA Increment II. NASA X-59 QueSST B-21 Raider / J-36 Electric / eVTOL"
+  ]
+]

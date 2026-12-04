@@ -1001,7 +1001,33 @@ export function archetypeFor(type: string): { key: string; profile: Archetype } 
   }
   if (/airliner|transport|airplane|liner/.test(lower)) return { key: 'Twin-Engine Airliner', profile: ARCHETYPES['Twin-Engine Airliner'] };
   if (/bomber/.test(lower)) return { key: 'Twin-Engine Heavy Bomber', profile: ARCHETYPES['Twin-Engine Heavy Bomber'] };
-  if (/helicopter|rotor|autogyro/.test(lower)) return { key: 'Twin-Rotor Helicopter', profile: ARCHETYPES['Twin-Rotor Helicopter'] };
+  if (/UAV|drone|unmanned/i.test(type)) {
+    return { key: 'UAV', profile: {
+      category: 'airplane', architecture: 'tube-and-wing', propulsion: 'piston', mission: ['recon'],
+      structure: 'Unmanned fixed-wing airframe with autonomous flight control and sensor payload.',
+      operations: 'Remote or autonomous mission; satellite/line-of-sight link; ISR or strike.',
+      handling: 'No onboard pilot; stability augmented by autopilot; ground-controlled or autonomous.',
+      mechanism: 'Conventional aerodynamics with autopilot replacing the pilot.',
+      systems: ['autopilot', 'sensor payload', 'data link', 'GPS/INS'],
+      abilities: ['persistent ISR', 'autonomous flight'],
+      limits: ['data-link latency', 'weather', 'endurance'],
+      physics: { massKg: 1200, wingAreaM2: 12, clMax: 1.4, cd0: 0.025, thrustN: 6000, neverExceedKt: 220, cruiseKt: 180, stallKt: 60 },
+    } };
+  }
+  if (/airlifter|cargo|transport/i.test(type)) {
+    return { key: 'Airlifter', profile: {
+      category: 'airplane', architecture: 'tube-and-wing', propulsion: 'turboprop', mission: ['cargo'],
+      structure: 'Large cargo fuselage with rear ramp, high wing and robust landing gear.',
+      operations: 'Tactical/strategic airlift into austere strips; cargo loading and airdrop.',
+      handling: 'Heavy, stable; short-field performance; careful weight-and-balance.',
+      mechanism: 'High wing + powerful engines enable short rough-field operations.',
+      systems: ['rear ramp', 'turboprop engines', 'cargo floor', 'navigation'],
+      abilities: ['heavy airlift', 'austere field operations'],
+      limits: ['runway length', 'payload-range trade'],
+      physics: { massKg: 70000, wingAreaM2: 160, clMax: 1.5, cd0: 0.03, thrustN: 180000, neverExceedKt: 320, cruiseKt: 290, stallKt: 100 },
+    } };
+  }
+  if (/rotorcraft|helicopter|autogyro/.test(lower)) return { key: 'Twin-Rotor Helicopter', profile: ARCHETYPES['Twin-Rotor Helicopter'] };
   if (/airship|dirigible/.test(lower)) return { key: 'Rigid Dirigible Airship', profile: ARCHETYPES['Rigid Dirigible Airship'] };
   if (/boat|amphibian|float|hydravion/.test(lower)) return { key: 'Biplane Flying Boat', profile: ARCHETYPES['Biplane Flying Boat'] };
   if (/jet/.test(lower)) return { key: 'Experimental Turbojet', profile: ARCHETYPES['Experimental Turbojet'] };
