@@ -11,6 +11,11 @@ import {
   groupByEra,
   searchRecords,
   DERIVED_FLEET,
+  DOSSIERS,
+  REGISTRY_398,
+  buildDossier,
+  ERA_TECH,
+  SPECIFICS,
 } from '../src/index';
 
 describe('Historical aircraft registry', () => {
@@ -60,8 +65,7 @@ describe('Historical aircraft registry', () => {
     expect(linked.some((a) => a.physicsSpecId === 'cessna-172')).toBe(true);
   });
 
-  it('derives ALL registry aircraft into flyable specs and 3D models', () => {
-    // Every one of the ~123 aircraft must produce a full record + model descriptor.
+  it('derives ALL 398 registry aircraft into flyable specs and 3D models', () => {
     expect(DERIVED_FLEET.length).toBe(398);
     for (const d of DERIVED_FLEET) {
       expect(d.record.id).toBeTruthy();
@@ -72,8 +76,40 @@ describe('Historical aircraft registry', () => {
       expect(d.model.wingCount).toBeGreaterThanOrEqual(1);
       expect(d.model.engineCount).toBeGreaterThanOrEqual(1);
     }
-    // The first and last aircraft are correctly classified.
     expect(DERIVED_FLEET[0].record.year).toBe(1903);
     expect(DERIVED_FLEET[DERIVED_FLEET.length - 1].record.year).toBeGreaterThanOrEqual(2025);
+  });
+
+  it('builds a complete research dossier for all 398 aircraft', () => {
+    expect(DOSSIERS.length).toBe(398);
+    for (const d of DOSSIERS) {
+      expect(d.structure).toBeTruthy();
+      expect(d.operations).toBeTruthy();
+      expect(d.handling).toBeTruthy();
+      expect(d.mechanism).toBeTruthy();
+      expect(d.power).toBeTruthy();
+      expect(d.systems.length).toBeGreaterThan(0);
+      expect(d.abilities.length).toBeGreaterThan(0);
+      expect(d.barriers.length).toBeGreaterThan(0);
+      expect(d.eraContext.label).toBeTruthy();
+      expect(d.performance.massKg).toBeGreaterThan(0);
+      expect(d.records).toBeTruthy();
+    }
+  });
+
+  it('covers every technology era and has curated iconic specifics', () => {
+    const eras = new Set(DOSSIERS.map((d) => d.eraContext.label));
+    expect(eras.size).toBe(Object.keys(ERA_TECH).length);
+    expect(Object.keys(SPECIFICS).length).toBeGreaterThanOrEqual(10);
+    const wright = DOSSIERS.find((d) => d.id === 'wright-flyer-i')!;
+    expect(wright.records).toContain('12 seconds');
+    const sr71 = DOSSIERS.find((d) => d.name.includes('SR-71'))!;
+    expect(sr71.structure).toContain('Titanium');
+  });
+
+  it('builds a dossier from any registry tuple directly', () => {
+    const d = buildDossier(REGISTRY_398[0], DERIVED_FLEET[0]);
+    expect(d.id).toBe('wright-flyer-i');
+    expect(d.year).toBe(1903);
   });
 });

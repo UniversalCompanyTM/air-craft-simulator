@@ -99,7 +99,7 @@ Solid foundation across the whole stack — all packages type-check clean, **27/
 - **avdb** — real-world airports + great-circle routing + "non-magical" landing/range rules (7 tests)
 - **terrain** — Google map tiles + procedural elevation + 3D Tiles adapter (6 tests)
 - **copilot** — startle detection + NLR URP reset + emergency callouts (8 tests)
-- **registry** — **398 flyable aircraft** (every year 1903–2026): full archetype research (structures, operations, physics, abilities, barriers, limits, power, records) + parametric 3D models (7 tests)
+- **registry** — **398 flyable aircraft** (every year 1903–2026): deep Research Dossiers (structures, operations, flight dynamics, mechanism, power, systems, abilities, barriers, performance, records) + era technology profiles + curated specifics for iconic ships + parametric 3D models (10 tests)
 - **web** — Hangar, Cockpit (3D + instruments + copilot + scenarios + Shared World), Fleet Timeline, Route Planner, Academy/PDF certs
 - **server** — multiplayer airspace + co-pilot control forwarding + PDF certificate mint/verify (live-tested)
 - **mobile** — Capacitor Android shell with Universal Company™ branding + APK build guide

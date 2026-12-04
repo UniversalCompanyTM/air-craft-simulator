@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import {
   AIRCRAFT,
+  DOSSIERS,
   groupByEra,
   searchRecords,
   type AircraftRecord,
 } from '@aircraft/registry';
+import { DossierPanel } from './DossierPanel';
 
 /**
  * Fleet Timeline — the year-by-year aviation museum.
@@ -83,11 +85,17 @@ export function FleetTimeline({ onFly }: { onFly?: (id: string) => void }) {
 }
 
 function FleetDetail({ record, onClose, onFly }: { record: AircraftRecord; onClose: () => void; onFly?: (id: string) => void }) {
+  const [tab, setTab] = useState<'overview' | 'dossier'>('overview');
+  const dossier = useMemo(() => DOSSIERS.find((d) => d.id === record.id), [record.id]);
   const s = record.specs;
   return (
     <div className="fleet-detail-backdrop" onClick={onClose}>
       <aside className="fleet-detail" onClick={(e) => e.stopPropagation()}>
         <button className="fleet-close" onClick={onClose}>×</button>
+        <div className="fleet-tabs">
+          <button className={tab === 'overview' ? 'active' : ''} onClick={() => setTab('overview')}>Overview</button>
+          <button className={tab === 'dossier' ? 'active' : ''} onClick={() => setTab('dossier')}>Research Dossier</button>
+        </div>
         <span className="fleet-detail-year">{record.year}</span>
         <h2>{record.name}</h2>
         <span className="fleet-detail-maker">{record.maker}</span>
@@ -100,6 +108,11 @@ function FleetDetail({ record, onClose, onFly }: { record: AircraftRecord; onClo
             Fly this aircraft (3D)
           </button>
         )}
+
+        {tab === 'dossier' ? (
+          dossier ? <DossierPanel dossier={dossier} /> : <p>No dossier available.</p>
+        ) : (
+          <>
 
         <h3>Exterior / Airframe</h3>
         <p className="fleet-detail-line">
@@ -132,6 +145,8 @@ function FleetDetail({ record, onClose, onFly }: { record: AircraftRecord; onClo
           <div className="fleet-detail-flyable">
             ✓ Flyable in the simulator (physics: {record.physicsSpecId})
           </div>
+        )}
+          </>
         )}
       </aside>
     </div>

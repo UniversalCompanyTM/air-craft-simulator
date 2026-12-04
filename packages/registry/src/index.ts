@@ -10,16 +10,21 @@ export * from './data';
 export * from './fleet1903';
 export * from './fleet398';
 export * from './archetypes';
+export * from './dossier';
 export * from './derive';
 
 import { AIRCRAFT } from './data';
 import { REGISTRY_398 } from './fleet398';
 import { derive } from './derive';
+import { buildDossier } from './dossier';
 import type { AircraftRecord } from './schema';
 
 /** All 398 aircraft derived into flyable specs + 3D model descriptors. */
 export const DERIVED_FLEET = REGISTRY_398.map(derive);
 export const ALL_RECORDS: AircraftRecord[] = DERIVED_FLEET.map((d) => d.record);
+
+/** Full research dossier for every one of the 398 aircraft. */
+export const DOSSIERS = REGISTRY_398.map((t, i) => buildDossier(t, DERIVED_FLEET[i]));
 
 export function byYear(year: number): AircraftRecord[] {
   return AIRCRAFT.filter((r) => r.year === year);
