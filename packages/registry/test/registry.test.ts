@@ -10,6 +10,7 @@ import {
   sortedByYear,
   groupByEra,
   searchRecords,
+  DERIVED_FLEET,
 } from '../src/index';
 
 describe('Historical aircraft registry', () => {
@@ -57,5 +58,22 @@ describe('Historical aircraft registry', () => {
     const linked = AIRCRAFT.filter((a) => a.physicsSpecId);
     expect(linked.length).toBeGreaterThan(0);
     expect(linked.some((a) => a.physicsSpecId === 'cessna-172')).toBe(true);
+  });
+
+  it('derives ALL registry aircraft into flyable specs and 3D models', () => {
+    // Every one of the ~123 aircraft must produce a full record + model descriptor.
+    expect(DERIVED_FLEET.length).toBeGreaterThanOrEqual(120);
+    for (const d of DERIVED_FLEET) {
+      expect(d.record.id).toBeTruthy();
+      expect(d.record.year).toBeGreaterThanOrEqual(1903);
+      expect(d.physics.massKg).toBeGreaterThan(0);
+      expect(d.physics.wingAreaM2).toBeGreaterThan(0);
+      expect(d.model.spanM).toBeGreaterThan(0);
+      expect(d.model.wingCount).toBeGreaterThanOrEqual(1);
+      expect(d.model.engineCount).toBeGreaterThanOrEqual(1);
+    }
+    // The first and last aircraft are correctly classified.
+    expect(DERIVED_FLEET[0].record.year).toBe(1903);
+    expect(DERIVED_FLEET[DERIVED_FLEET.length - 1].record.year).toBeGreaterThanOrEqual(2025);
   });
 });

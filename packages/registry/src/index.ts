@@ -7,9 +7,18 @@
 
 export * from './schema';
 export * from './data';
+export * from './fleet1903';
+export * from './archetypes';
+export * from './derive';
 
 import { AIRCRAFT } from './data';
+import { REGISTRY_1903_2026 } from './fleet1903';
+import { derive } from './derive';
 import type { AircraftRecord } from './schema';
+
+/** All ~123 aircraft derived from the master registry, ready to fly. */
+export const DERIVED_FLEET = REGISTRY_1903_2026.map(derive);
+export const ALL_RECORDS: AircraftRecord[] = DERIVED_FLEET.map((d) => d.record);
 
 export function byYear(year: number): AircraftRecord[] {
   return AIRCRAFT.filter((r) => r.year === year);

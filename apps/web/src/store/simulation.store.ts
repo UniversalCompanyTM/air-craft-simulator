@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import type { AircraftSpec } from '@aircraft/physics';
 
 export interface Telemetry {
   position: { x: number; y: number; z: number };
@@ -24,7 +25,7 @@ export interface SimulationState {
   activeSpecId: string;
   telemetry: Telemetry | null;
   paused: boolean;
-  init: (specId: string) => void;
+  init: (specId: string, spec?: AircraftSpec) => void;
   setControls: (controls: Record<string, number>) => void;
   reset: () => void;
   togglePause: () => void;
@@ -41,7 +42,7 @@ export const useSimulationStore = create<SimulationState>((set, get) => ({
   telemetry: null,
   paused: false,
 
-  init: (specId: string) => {
+  init: (specId: string, spec?: AircraftSpec) => {
     const existing = get().worker;
     if (existing) existing.terminate();
 
@@ -56,7 +57,7 @@ export const useSimulationStore = create<SimulationState>((set, get) => ({
         console.error('[physics]', msg.message);
       }
     };
-    worker.postMessage({ type: 'init', specId });
+    worker.postMessage({ type: 'init', specId, spec });
 
     // Kick off the fixed-timestep loop driven from the main thread's rAF.
     const loop = () => {

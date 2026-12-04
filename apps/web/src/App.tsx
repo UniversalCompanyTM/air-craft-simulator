@@ -65,7 +65,9 @@ export default function App() {
         {route === 'hangar' && <Hangar onFly={(id) => { setActiveSpecId(id); setRoute('cockpit'); }} />}
         {route === 'cockpit' && activeSpecId && <Cockpit specId={activeSpecId} onBack={() => setRoute('hangar')} />}
         {route === 'routes' && <RoutePlanner />}
-        {route === 'fleet' && <FleetTimeline />}
+        {route === 'fleet' && (
+          <FleetTimeline onFly={(id) => { setActiveSpecId(id); setRoute('cockpit'); }} />
+        )}
         {route === 'academy' && <Academy />}
       </main>
     </div>

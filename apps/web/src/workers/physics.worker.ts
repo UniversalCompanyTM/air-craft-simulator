@@ -10,7 +10,7 @@
  *   out: { type: 'telemetry', ... }      (after each step)
  */
 
-import { Aircraft, CATALOG, defaultFlightControls, type FlightControlInputs } from '@aircraft/physics';
+import { Aircraft, CATALOG, defaultFlightControls, type AircraftSpec, type FlightControlInputs } from '@aircraft/physics';
 
 let aircraft: Aircraft | null = null;
 
@@ -19,9 +19,11 @@ self.onmessage = (event: MessageEvent) => {
 
   switch (msg.type) {
     case 'init': {
-      const spec = CATALOG[msg.specId as string];
+      // Accept either a catalog id OR a full spec (for registry aircraft).
+      let spec: AircraftSpec | undefined = msg.spec as AircraftSpec | undefined;
+      if (!spec && msg.specId) spec = CATALOG[msg.specId as string];
       if (!spec) {
-        self.postMessage({ type: 'error', message: `Unknown aircraft: ${msg.specId}` });
+        self.postMessage({ type: 'error', message: `Unknown aircraft spec: ${msg.specId}` });
         return;
       }
       aircraft = new Aircraft(spec, defaultFlightControls(), {

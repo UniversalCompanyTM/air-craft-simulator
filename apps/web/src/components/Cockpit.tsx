@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { CATALOG } from '@aircraft/physics';
+import { DERIVED_FLEET } from '@aircraft/registry';
 import type { EmergencyKind, CopilotTelemetry } from '@aircraft/copilot';
 import { useSimulationStore } from '../store/simulation.store';
 import { FlightScene } from '../render/FlightScene';
+import { specFor } from '../render/specFor';
 import { AttitudeIndicator } from './instruments/AttitudeIndicator';
 import { AirspeedTape } from './instruments/AirspeedTape';
 import { AltimeterTape } from './instruments/AltimeterTape';
@@ -30,20 +32,27 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
   const sceneRef = useRef<FlightScene | null>(null);
   const dragRef = useRef<{ startX: number; startY: number } | null>(null);
 
+  // Look up this aircraft in the full 1903–2026 registry; derive a flyable
+  // physics spec + parametric 3D model descriptor if found.
+  const baseSpec = CATALOG[specId];
+  const derived = DERIVED_FLEET.find((d) => d.record.id === specId);
+  const flyableSpec = derived ? specFor(derived) : baseSpec;
+  const modelDescriptor = derived?.model;
+
   useEffect(() => {
-    init(specId);
-  }, [specId, init]);
+    if (flyableSpec) init(specId, flyableSpec);
+  }, [specId, init, flyableSpec]);
 
   // Mount the 3D scene onto the canvas.
   useEffect(() => {
     if (!canvasRef.current) return;
-    const scene = new FlightScene(canvasRef.current);
+    const scene = new FlightScene(canvasRef.current, modelDescriptor);
     sceneRef.current = scene;
     return () => {
       scene.dispose();
       sceneRef.current = null;
     };
-  }, []);
+  }, [modelDescriptor]);
 
   // Forward telemetry to the renderer each frame.
   useEffect(() => {
@@ -81,8 +90,6 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
     // Spring back to neutral so the aircraft levels out when released.
     setTouch({ pitch: 0, roll: 0 });
   };
-
-  const spec = CATALOG[specId];
 
   const nudge = (field: 'pitch' | 'roll', delta: number) => {
     setTouch((t) => ({ ...t, [field]: Math.max(-1, Math.min(1, t[field] + delta)) }));
@@ -162,7 +169,7 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
         onPointerCancel={onPointerUp}
       />
 
-      {!ready && <div className="cockpit-loading">Preparing {spec?.name}…</div>}
+      {!ready && <div className="cockpit-loading">Preparing {flyableSpec?.name}…</div>}
 
       <div className="hud">
         <AttitudeIndicator telemetry={telemetry} />

@@ -11,7 +11,7 @@ import {
  * Shows every aircraft from 1903 to today, grouped by era, with a detail
  * drawer for interior (systems), exterior (architecture), and abilities.
  */
-export function FleetTimeline() {
+export function FleetTimeline({ onFly }: { onFly?: (id: string) => void }) {
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<AircraftRecord | null>(null);
   const [eraFilter, setEraFilter] = useState<string>('all');
@@ -77,12 +77,12 @@ export function FleetTimeline() {
         ))}
       </div>
 
-      {selected && <FleetDetail record={selected} onClose={() => setSelected(null)} />}
+      {selected && <FleetDetail record={selected} onClose={() => setSelected(null)} onFly={onFly} />}
     </section>
   );
 }
 
-function FleetDetail({ record, onClose }: { record: AircraftRecord; onClose: () => void }) {
+function FleetDetail({ record, onClose, onFly }: { record: AircraftRecord; onClose: () => void; onFly?: (id: string) => void }) {
   const s = record.specs;
   return (
     <div className="fleet-detail-backdrop" onClick={onClose}>
@@ -94,6 +94,12 @@ function FleetDetail({ record, onClose }: { record: AircraftRecord; onClose: () 
         <p className="fleet-detail-blurb">{record.blurb}</p>
 
         {record.milestone && <p className="fleet-detail-milestone">★ {record.milestone}</p>}
+
+        {onFly && (
+          <button className="fly-btn fleet-fly-btn" onClick={() => { onFly(record.id); onClose(); }}>
+            Fly this aircraft (3D)
+          </button>
+        )}
 
         <h3>Exterior / Airframe</h3>
         <p className="fleet-detail-line">

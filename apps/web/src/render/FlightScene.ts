@@ -9,6 +9,8 @@
 
 import * as THREE from 'three';
 import type { Telemetry } from '../store/simulation.store';
+import { buildAircraftModel, disposeModel } from './AircraftModel';
+import type { ModelDescriptor } from '@aircraft/registry';
 import {
   createProceduralTerrain,
   createTileTerrain,
@@ -26,7 +28,7 @@ export class FlightScene {
   private rafId = 0;
   private lastTelemetry: Telemetry | null = null;
 
-  constructor(canvas: HTMLCanvasElement) {
+  constructor(canvas: HTMLCanvasElement, model?: ModelDescriptor) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.setSize(canvas.clientWidth, canvas.clientHeight);
@@ -66,7 +68,7 @@ export class FlightScene {
     this.scene.add(runway);
 
     // Aircraft placeholder — a simple stylized airframe to orient the pilot.
-    this.aircraftGroup = this.buildAircraft();
+    this.aircraftGroup = model ? buildAircraftModel(model) : this.buildAircraft();
     this.scene.add(this.aircraftGroup);
 
     this.rafId = requestAnimationFrame(this.loop);
