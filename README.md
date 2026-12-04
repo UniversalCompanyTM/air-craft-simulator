@@ -23,6 +23,7 @@ aircraft/
 │   ├── avdb/       # aviation infra DB (JFK/LGA/HAP), great-circle routing, landing/range rules
 │   ├── terrain/    # real-world terrain: Google Map tiles + procedural elevation + 3D Tiles adapter
 │   ├── copilot/    # AI ATC copilot: startle detection + URP reset + emergency callouts
+│   ├── registry/   # year-by-year historical fleet (1903 Wright Flyer → modern/eVTOL)
 │   └── shared/     # shared types: certificates, careers, multiplayer events
 ```
 
@@ -98,8 +99,9 @@ Solid foundation across the whole stack — all packages type-check clean, **27/
 - **avdb** — real-world airports + great-circle routing + "non-magical" landing/range rules (7 tests)
 - **terrain** — Google map tiles + procedural elevation + 3D Tiles adapter (6 tests)
 - **copilot** — startle detection + NLR URP reset + emergency callouts (8 tests)
-- **web** — Hangar, Cockpit (3D + instruments + copilot + scenarios), Route Planner, Academy/PDF certs
-- **server** — multiplayer airspace + PDF certificate mint/verify (live-tested)
+- **registry** — year-by-year fleet 1903 → modern, architecture taxonomy (6 tests)
+- **web** — Hangar, Cockpit (3D + instruments + copilot + scenarios + Shared World), Fleet Timeline, Route Planner, Academy/PDF certs
+- **server** — multiplayer airspace + co-pilot control forwarding + PDF certificate mint/verify (live-tested)
 - **mobile** — Capacitor Android shell with Universal Company™ branding + APK build guide
 
-Next up: wire Firebase (dedicated `aircraft` project) for real auth + Firestore + cert minting, add Google 3D Tiles buildings, and multiplayer co-piloting.
+Next up: stream Google Photorealistic 3D Tiles buildings, wire real certificate minting to Firestore, and expand the shared-world fleet.

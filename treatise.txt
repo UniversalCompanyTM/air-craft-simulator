@@ -1,0 +1,598 @@
+MASTER AEROSPACE & AVIATION REFERENCE COMPENDIUM
+The Complete Treatise & Encyclopedia of
+Aviation: Physics, Architectures,
+Manufacturing, Operations & Global
+Governance
+Synthesizing MIT OpenCourseWare (Courses 16.01, 16.06, 16.100, 16.333, 16.885J), FAA
+Handbooks & AIM, ICAO Annexes, EASA CS-25, NASA Glenn Research Center, SKYbrary, and
+NTSB Recorder Engineering into a unified, progressive reference from first principles to flight-
+deck and engineering mastery.
+Contents
+Chapter 1 · All Aircraft Categories, Classes & Airframe Architectures 2
+Chapter 2 · Classical & Compressible Aerodynamics (MIT 16.100 & NASA) 4
+Chapter 3 · Flight Dynamics, Stability Modes & Control Laws (MIT 16.333 / 16.06) 6
+Chapter 4 · How an Aircraft Is Made: Design, Manufacturing & Certification 8
+Chapter 5 · Propulsion, Breguet Range & Core Aircraft Systems 8
+Chapter 6 · Cockpit Instruments, Avionics & Radio Navigation Signals 10
+Chapter 7 · Real Maps, Airspace Classes, Airways & Wake Turbulence 10
+Chapter 8 · Aviation Meteorology, ISA Atmosphere, METARs & Weather Hazards 11
+Chapter 9 · Airport Infrastructure, Runway Markings, Lighting & De-Icing 11
+Chapter 10 · Piloting Operations, V-Speeds & Abnormal Component Behavior 12
+Chapter 11 · Human Factors, Aeromedical Physiology & CRM 12
+Chapter 12 · Maintenance Checks (A–D), NDT, MEL & NTSB FDR Engineering 13
+Chapter 13 · Global Governance: ICAO Annexes, FAA & EASA Frameworks 13
+Chapter 14 · Military, Stealth, Unmanned (UAS) & Future Sustainable Aviation 14
+Chapter 15 · Aviation World Records & Engineering Milestones 14
+Sources & Authoritative Repositories 15
+
+===== PAGE BREAK =====
+
+Page 2 of 15The Complete Treatise & Encyclopedia of Aviation
+Chapter 1 · All Aircraft Categories, Classes & Airframe
+Architectures
+Aviation regulators—including the FAA, ICAO, and EASA—classify aircraft by lift mechanism
+and pilot certification class. Aerospace engineers further divide flying vehicles into distinct
+structural and aerodynamic architectures.
+1.1 Regulatory Categories & Classes
+Category Classes / Sub-Types Lift Mechanism & Representative Examples
+Airplane ASEL, AMEL, ASES, AMES
+(Single/Multi-Engine Land &
+Sea)
+Engine-driven fixed-wing aircraft supported by
+dynamic airflow (Cessna 172, Boeing 787, DHC-6
+Twin Otter).
+Rotorcraft Helicopter, Gyroplane Rotating airfoils (rotors). Helicopters drive rotors
+via engine torque; gyroplanes use unpowered
+autorotating rotors.
+Glider Sailplane, Motor Glider Heavier-than-air craft without continuous thrust;
+converts altitude or atmospheric thermals into
+forward glide.
+Lighter-than-
+Air
+Airship (Dirigible), Free
+Balloon
+Aerostatic buoyancy using heated air or lifting
+gas (helium) lighter than displaced ambient air
+(Zeppelin NT).
+Powered Lift Tiltrotor, Tiltwing, Vectored-
+Thrust
+Vertical takeoff/landing like a helicopter,
+transitioning in cruise to fixed-wing lift (Bell
+Boeing V-22 Osprey).
+Powered
+Parachute &
+Weight-Shift
+Land / Sea variants Ram-air parafoil or flex-wing trike steered by
+shifting pilot-carriage center of gravity.
+1.2 Complete Taxonomy of Fixed-Wing & Rotary-Wing Architectures
+Architecture Key Structural & Aerodynamic Traits Real-World Examples
+Conventional Tube-
+and-Wing
+Cylindrical pressurized fuselage, swept or
+straight wings, rear empennage; optimal
+gate compatibility and structural
+efficiency.
+Cessna 172, Boeing 737,
+Airbus A320, Boeing 787,
+Airbus A350
+
+===== PAGE BREAK =====
+
+Page 3 of 15The Complete Treatise & Encyclopedia of Aviation
+Architecture Key Structural & Aerodynamic Traits Real-World Examples
+Double-Deck / Heavy
+Wide-Body
+Twin-aisle or full upper deck with high-
+aspect-ratio wings and 2–4 high-bypass
+turbofans for ultra-long-haul payload.
+Boeing 747-8, Airbus A380,
+Antonov An-124
+Canard & Pusher Horizontal stabilizer ahead of main wing;
+canard lifts upward and stalls first,
+providing inherent stall-proofing.
+Rutan Long-EZ, Beechcraft
+Starship, Piaggio P.180 Avanti
+Flying Wing &
+Blended Wing Body
+(BWB)
+Eliminates fuselage and vertical tail; entire
+airframe generates lift, slashing wetted-
+area drag and radar signature.
+Northrop B-2 Spirit, B-21
+Raider, JetZero BWB
+Twin-Boom Central nacelle flanked by two parallel tail
+booms; accommodates rear-loading cargo
+ramps or central pusher engines.
+Lockheed P-38 Lightning,
+Cessna 337, WhiteKnightTwo
+Biplane & Triplane Stacked wings braced by struts and wires;
+high structural rigidity and low-speed roll
+rate, higher interference drag.
+Pitts Special, Boeing
+Stearman, Sopwith Triplane
+Flying Boat &
+Amphibian
+Stepped planing hull with wingtip floats or
+retractable wheels for water and runway
+operations.
+Consolidated PBY Catalina,
+Bombardier CL-415, Beriev
+Be-200
+Supersonic Delta &
+Lifting Body
+Thin, sharply swept ogival or compound
+delta wings minimizing wave drag; strong
+vortex lift at high landing AoA.
+Concorde, Lockheed SR-71
+Blackbird, Dassault Mirage
+2000
+Single Main + Tail
+Rotor
+Anti-torque tail rotor counters main-rotor
+torque; simple mechanics, ~10% power
+spent on tail rotor.
+Sikorsky UH-60 Black Hawk,
+Robinson R44, Airbus H145
+Tandem Rotor Counter-rotating fore-and-aft rotors
+cancel torque without a tail rotor; all power
+goes to lift with wide CG envelope.
+Boeing CH-47 Chinook, CH-
+46 Sea Knight
+Coaxial & Synchropter Counter-rotating rotors on one mast
+(coaxial) or angled intermeshing masts
+(synchropter); compact footprint.
+Kamov Ka-52 (coaxial),
+Kaman K-MAX (synchropter)
+NOTAR & Multi-Rotor
+eVTOL
+NOTAR replaces tail rotor with Coanda-
+effect tailboom jet; eVTOLs use distributed
+electric lift/cruise rotors.
+MD 520N (NOTAR), Joby S4,
+Archer Midnight
+
+===== PAGE BREAK =====
+
+Page 4 of 15The Complete Treatise & Encyclopedia of Aviation
+1.3 Airframe Materials & Semi-Monocoque Construction
+Modern aircraft use semi-monocoque construction: stressed outer skins carry flight and
+pressurization loads alongside internal stringers, longerons, and transverse bulkheads. Key
+aerospace materials include 2024-T3 aluminum (fatigue-resistant fuselage skins), 7075-T6
+aluminum (high-strength wing spars), Ti-6Al-4V titanium (engine pylons and landing gear
+forgings), and Carbon-Fiber Reinforced Polymer (CFRP) composites (~50% by weight on the
+Boeing 787 and Airbus A350, eliminating skin corrosion and permitting lower 6,000-ft cabin
+altitudes).
+Chapter 2 · Classical & Compressible Aerodynamics (MIT
+16.100 & NASA)
+In steady, unaccelerated flight, four vector forces balance: Lift opposes Weight, and Thrust
+opposes Drag (NASA Glenn Research Center). As taught in MIT OCW 16.100 Aerodynamics,
+aerodynamicists analyze wings across four escalating regimes: inviscid potential flow, viscous
+boundary layers, finite-wing lifting-line theory, and compressible transonic/supersonic flow.
+Figure 2.1 — Equilibrium of the four forces in steady, level flight. Source: NASA Glenn Research Center.
+2.1 Potential Flow, Kutta Condition & Prandtl Lifting-Line Theory
+Under MIT 16.100, 2D airfoil lift arises from circulation (Γ) enforced by the Kutta condition,
+which requires airflow to leave a sharp trailing edge smoothly rather than wrapping around it.
+In Thin Airfoil Theory, the lift slope is 2π per radian (~0.11 per degree) around the aerodynamic
+center (quarter-chord, 25% MAC).
+
+===== PAGE BREAK =====
+
+Page 5 of 15The Complete Treatise & Encyclopedia of Aviation
+Real 3D wings have finite span, creating high-pressure-to-low-pressure wingtip vortices and
+downwash. Prandtl's Lifting-Line Theory and Trefftz-plane analysis show that induced drag
+(CD,i) is minimized by an elliptical lift distribution and scales inversely with Aspect Ratio (AR):
+Lift Equation & Finite-Wing Induced Drag (MIT 16.100)
+𝐿 = 1
+2𝜌𝑣2𝑆𝐶𝐿 𝐶𝐷, 𝑖 = 𝐶𝐿
+2
+𝜋 ⋅ 𝑒 ⋅ AR
+Where e is the Oswald span efficiency factor (~0.75–0.95) and AR = b2/S is wing aspect ratio.
+High-aspect-ratio gliders and modern airliners (with winglets) slash induced drag.
+Figure 2.2 — Lift coefficient rises linearly until viscous boundary-layer separation (~16°). Flaps raise CL,max for
+slower landings.
+
+===== PAGE BREAK =====
+
+Page 6 of 15The Complete Treatise & Encyclopedia of Aviation
+Figure 2.3 — Total drag curve (MIT Unified Propulsion IV): minimum drag occurs where parasite drag equals induced
+drag (L/Dmax, best glide).
+2.2 Viscous Boundary Layers, Critical Mach & Supersonic Shocks
+Laminar vs. Turbulent Boundary Layers: Air near the wing skin slows to zero velocity (no-slip
+condition). Laminar boundary layers have lower skin-friction drag but separate easily; turbulent
+boundary layers carry higher momentum and resist stall separation longer (why vortex
+generators are placed ahead of control surfaces).
+Transonic Flow & Critical Mach (Mcrit): When an airliner cruises at Mach 0.80–0.85, airflow
+accelerating over the upper wing reaches Mach 1.0 locally, forming a normal shock wave that
+spikes wave drag and shifts lift aft (Mach tuck). Sweeping wings and using supercritical airfoils
+raises Mcrit.
+Supersonic Shocks & Expansion Fans: Above Mach 1.0, sharp-nosed airfoils generate oblique
+shock waves across compressive turns and Prandtl-Meyer expansion fans across convex
+corners, modeled numerically via Euler and Reynolds-Averaged Navier-Stokes (RANS) CFD
+solvers.
+Chapter 3 · Flight Dynamics, Stability Modes & Control Laws
+(MIT 16.333 / 16.06)
+Aircraft rotation around the center of gravity is governed by Euler angles (roll φ, pitch θ, yaw ψ)
+or singularity-free quaternions, as formalized in MIT 16.333 Aircraft Stability and Control and
+MIT 16.06 Principles of Automatic Control.
+
+===== PAGE BREAK =====
+
+Page 7 of 15The Complete Treatise & Encyclopedia of Aviation
+Figure 3.1 — Color key: cobalt blue = ailerons (roll); amber-orange = elevators (pitch); crimson red = rudder (yaw);
+sky blue = flaps (high lift); teal = spoilers (speedbrake/lift dump).
+3.1 Classic Longitudinal & Lateral-Directional Dynamic Modes
+Dynamic Mode Axis Timescale &
+Damping
+Physical Behavior & Control
+Short-Period
+Mode
+Longitudinal
+(Pitch)
+Fast (~1–3 sec),
+heavily damped
+Rapid pitch/AoA oscillation like a
+weathervane; governs stick-feel
+crispness.
+Phugoid Mode Longitudinal
+(Energy)
+Slow (~30–90 sec),
+lightly damped
+Long-period trade between airspeed
+(kinetic) and altitude (potential) at
+nearly constant AoA.
+Roll Subsidence Lateral (Roll) Very fast (<1 sec),
+non-oscillatory
+Exponential damping of roll rate via
+wing aerodynamic damping.
+Dutch Roll Lateral-
+Directional
+Moderate (~3–6 sec),
+lightly damped
+Coupled yaw-roll "fishtailing" on
+swept-wing jets; suppressed by
+active yaw dampers.
+Spiral Mode Lateral-
+Directional
+Slow (~20+ sec),
+often neutrally/weakly
+unstable
+Gradual tightening bank and nose-
+down spiral if left uncorrected
+hands-off.
+Modern Fly-by-Wire (FBW) systems use state-space feedback, Complementary / Kalman
+filtering of inertial (AHRS) and air-data sensors, and digital control laws: Normal Law enforces
+
+===== PAGE BREAK =====
+
+Page 8 of 15The Complete Treatise & Encyclopedia of Aviation
+alpha-floor stall, overspeed, bank (≤67°), and G-load protections; sensor failures degrade to
+Alternate Law or Direct Law.
+Chapter 4 · How an Aircraft Is Made: Design, Manufacturing &
+Certification
+Bringing a clean-sheet aircraft from conceptual sizing to passenger service takes 5–10 years
+and strict compliance with 14 CFR Part 25 / EASA CS-25.
+1 Conceptual Sizing & CFD: Engineers solve Thrust-to-Weight (T/W) and Wing-Loading
+(W/S) constraint diagrams for range, payload, and runway length, then validate transonic
+shocks and stall behavior in wind tunnels and CFD.
+2 Materials & Composite Autoclaves: Aluminum spars/ribs are CNC-milled from solid
+billets and shot-peened. On composite jets, Automated Fiber Placement (AFP) robots
+wind carbon-fiber plies onto mandrels for heat-and-pressure curing inside giant
+autoclaves.
+3 Final Assembly Line (FAL): Laser-aligned fuselage barrels mate at the wing-to-body
+join, followed by landing gear, hundreds of kilometers of avionics wiring,
+hydraulic/pneumatic lines, and engine pylons.
+4 Ultimate Load Static Test (14 CFR § 25.303 / § 25.305): Hydraulic jacks bend a static
+test airframe to limit load (zero permanent deformation) and then ultimate load (1.5 ×
+limit load) for at least 3 seconds without failure—flexing wide-body wingtips up ~25 ft.
+5 Flight Test & Type Certification: Dedicated prototypes complete flutter sweeps, VMU
+tail-strike takeoffs, flooded-runway water ingestion, and rejected-takeoff brake-energy
+tests to earn a Type Certificate.
+Chapter 5 · Propulsion, Breguet Range & Core Aircraft
+Systems
+As derived in MIT OCW 16.001 Unified Engineering, aircraft range unifies propulsion,
+aerodynamics, and structural mass fraction in the Breguet Range Equation:
+The Breguet Range Equation (MIT 16.001 Unified Engineering)
+𝑅 = 𝜂0 ⋅ ℎ𝑓
+𝑔 ⋅ 𝐿
+𝐷 ⋅ ln𝑊initial
+𝑊final
+Where η0 is overall propulsion efficiency (~0.2–0.4), hf is fuel heating value (J/kg, ~43 MJ/kg for
+Jet-A), L/D is aerodynamic lift-to-drag ratio, and Winitial/Wfinal is takeoff-to-landing weight ratio.
+
+===== PAGE BREAK =====
+
+Page 9 of 15The Complete Treatise & Encyclopedia of Aviation
+Figure 5.1 — High-bypass turbofan architecture (NASA Glenn Research Center). Bypass ratios of 9:1–12:1 generate
+80%+ of thrust from cold fan air.
+Figure 5.2 — Propulsive efficiency envelopes across subsonic and supersonic Mach regimes.
+Electrical, APU & Emergency RAT
+Engine-driven 115V 400Hz AC IDGs, 28V DC
+buses, Auxiliary Power Unit (APU), and a drop-
+down Ram Air Turbine (RAT) for dual-engine-
+out flight control power.
+Hydraulics, Bleed Air & Fuel Trim
+Triple-redundant 3,000–5,000 PSI hydraulics;
+compressor bleed air (or electric compressors
+on the 787) for pressurization and anti-ice;
+wing/center/tail-trim fuel tanks.
+
+===== PAGE BREAK =====
+
+Page 10 of 15The Complete Treatise & Encyclopedia of Aviation
+Chapter 6 · Cockpit Instruments, Avionics & Radio Navigation
+Signals
+Cockpit avionics fuse pitot-static pressure sensors and inertial gyros/AHRS onto Primary Flight
+Displays (PFDs), while ground and satellite radio signals guide aircraft to zero-visibility
+runways (FAA AIM Chapter 1).
+Instrument Sensor Source Measured Parameter Failure Signature
+Airspeed Indicator
+(ASI)
+Pitot tube + Static
+port
+Dynamic pressure
+(indicated knots)
+Blocked pitot + drain acts
+like an altimeter; rises in
+climb.
+Altimeter Static port only Barometric altitude
+(QNH)
+Blocked static freezes
+needle at altitude where
+blockage occurred.
+Vertical Speed (VSI) Static port
+(calibrated leak)
+Rate of climb/descent
+(fpm)
+Blocked static locks needle
+at zero.
+Attitude Indicator Gyroscope / AHRS Pitch & bank vs.
+artificial horizon
+Vacuum/AHRS loss causes
+slow precession or red
+failure flag.
+Heading Indicator Gyro /
+Magnetometer
+Stabilized magnetic
+heading
+Mechanical gyro drifts
+~15°/hr unless slaved to a
+flux valve.
+Turn Coordinator Canted gyro +
+Inclinometer
+3°/sec standard-rate
+turn & slip/skid
+"Step on the ball" with
+rudder to coordinate turns.
+VOR (108.0–117.95 MHz) & DME (960–1215 MHz): VHF phase-comparison radials paired with
+UHF slant-range distance in nautical miles.
+ILS (Instrument Landing System): VHF Localizer + UHF 3.0° Glideslope + Marker
+Beacons/DME; CAT I (200 ft DH) to CAT IIIc (zero-visibility autoland).
+GNSS / WAAS, ADS-B & TCAS II: Satellite RNAV/LPV approaches, 1090ES/978 UAT ADS-B
+broadcasts, and TCAS II collision-avoidance Resolution Advisories. Squawk 7500 (Hijack), 7600
+(Comm Loss), 7700 (Emergency).
+Chapter 7 · Real Maps, Airspace Classes, Airways & Wake
+Turbulence
+Pilots navigate via VFR Sectional Charts (1:500,000), IFR Enroute Low/High Charts, SIDs,
+STARs, and Approach Plates, correcting True North for Magnetic Variation and Compass
+Deviation (FAA AIM Chapter 3).
+
+===== PAGE BREAK =====
+
+Page 11 of 15The Complete Treatise & Encyclopedia of Aviation
+CLASS A (18,000 ft MSL / FL180 to FL600) — IFR Only, ATC Clearance Required
+High-altitude jet airways; standard altimeter 29.92 inHg (1013.25 hPa)
+CLASS E — General Controlled Airspace (typically 1,200 ft AGL to 18,000 ft MSL)
+CLASS B
+Major Hubs CLASS C
+Medium Hubs
+CLASS D
+Towered
+CLASS G — Uncontrolled (Surface to 700/1,200 ft AGL)
+Surface / Airport Runways
+SFC
+1,200'
+18,000'
+FL600
+Figure 7.1 — Vertical profile of FAA/ICAO airspace classes A through G.
+Routing follows Hemispherical Altitudes (Eastbound Odd / Westbound Even), Victor (V), Jet
+(J), and Q/T RNAV airways, Great-Circle arcs, North Atlantic Tracks (NATs), and ETOPS
+diversion corridors. Per EASA SIB 2017-10R1 (SKYbrary), heavy-jet wake turbulence vortices
+persist 2–3 minutes, sink at ~400 ft/min, and can cause severe induced roll up to 15–25 NM
+behind in RVSM (1,000 ft vertical separation) airspace.
+Chapter 8 · Aviation Meteorology, ISA Atmosphere, METARs
+& Weather Hazards
+Aircraft performance benchmarks against the International Standard Atmosphere (ISA) (FAA
+PHAK Ch. 4): 15°C (59°F), 1013.25 hPa (29.92 inHg), and a −2°C/1,000 ft lapse rate up to
+~36,000 ft (−56.5°C). Hot, High, and Humid air raises Density Altitude, slashing engine thrust
+and lengthening takeoff rolls.
+Decoding a Real METAR (FAA Aviation Weather Handbook)
+METAR HKJK 040900Z 06014G24KT 9999 FEW025 SCT040 24/12 Q1018 NOSIG
+HKJK = Nairobi Jomo Kenyatta | 040900Z = 4th day, 09:00 UTC | 06014G24KT = Wind 060° at
+14 kt gusting 24 kt | 9999 = Visibility ≥10 km | FEW025 SCT040 = Few 2,500 ft, Scattered 4,000
+ft | 24/12 = Temp 24°C / Dewpoint 12°C | Q1018 = Altimeter 1018 hPa.
+Pilots avoid mature Cumulonimbus thunderstorms by 20+ NM using X-band weather radar to
+evade hail, lightning, and microburst wind shear, while monitoring Jet Streams (100–200+ kt)
+for Clear Air Turbulence (CAT) and downwind mountain waves.
+Chapter 9 · Airport Infrastructure, Runway Markings, Lighting
+
+===== PAGE BREAK =====
+
+Page 12 of 15The Complete Treatise & Encyclopedia of Aviation
+& De-Icing
+Runway Numbering & Markings: Magnetic heading rounded to nearest 10° (e.g., 09/27 =
+090°/270°). White markings denote runways; yellow markings denote taxiways and hold-short
+lines.
+PAPI / VASI Glideslope Lights: 2 White + 2 Red lights indicate an exact 3° visual glideslope to
+touchdown.
+Ground De-Icing: Heated Type I (orange) melts frost/ice; thickened Type IV (green) prevents
+refreezing during taxi within certified Holdover Times (HOT).
+Chapter 10 · Piloting Operations, V-Speeds & Abnormal
+Component Behavior
+Flights progress from Preflight Weight & Balance → Takeoff (V1 decision, VR rotate, V2 climb)
+→ Cruise (Mach / Cost Index) → Top of Descent (3:1 rule: 3 NM per 1,000 ft) → Stabilized
+Approach (1,000 ft IMC / 500 ft VMC) → Flare, Ground Spoilers, Thrust Reversers &
+Autobrakes.
+V-Speed Definition Operational Significance
+VS0 / VS1 Stall Speed (Landing /
+Clean)
+Minimum steady flight speed with flaps/gear down
+(VS0) or retracted (VS1).
+V1 / VR / V2 Takeoff Decision / Rotate
+/ Safety
+V1 commits to flight; VR rotates; V2 guarantees
+single-engine climb by 35 ft AGL.
+VMC Minimum Control Speed
+(OEI)
+Minimum speed where rudder can counter
+asymmetric thrust with one engine failed.
+VFE / VREF Max Flap / Landing
+Reference
+VFE limits flap extension; VREF (1.3 × VS0) is target
+speed at 50 ft threshold.
+Abnormal Behavior: Leading-edge icing cuts maximum lift 30%+ and causes premature stalls;
+flap asymmetry triggers automatic mechanical locks; microburst wind shear demands
+immediate max thrust and pitch-to-stick-shaker recovery.
+Chapter 11 · Human Factors, Aeromedical Physiology & CRM
+Hypoxia & TUC: At FL350 during rapid decompression, Time of Useful Consciousness (TUC) is
+just 30–60 seconds—don oxygen masks immediately before troubleshooting.
+Spatial Disorientation: Inner-ear semicircular canals create false illusions (The Leans,
+Graveyard Spiral) in clouds; pilots must trust cockpit instruments exclusively.
+
+===== PAGE BREAK =====
+
+Page 13 of 15The Complete Treatise & Encyclopedia of Aviation
+IMSAFE & CRM/TEM: Pilots audit readiness via IMSAFE (Illness, Medication, Stress, Alcohol,
+Fatigue, Emotion) and apply Crew Resource Management (CRM) and Threat & Error
+Management (TEM).
+Chapter 12 · Maintenance Checks (A–D), NDT, MEL & NTSB
+FDR Engineering
+Check Typical Interval Labor /
+Downtime
+Inspection Scope
+Line / Transit Every flight / Daily ~1–2 hours Tires, brakes, fluids, walk-around, MEL
+dispatch check.
+A-Check 400–600 flight hours 50–70 man-hours Overnight filter/fluid servicing and
+system functional checks.
+C-Check 20–24 months Up to 6,000 hrs
+(1–4 wks)
+Deep structural, corrosion, and
+component inspection in hangar.
+D-Check
+(HMV)
+6–10 years Up to 50,000 hrs
+(~2 mos)
+Cabin/paint stripped; landing gear &
+flight controls overhauled.
+Technicians apply Non-Destructive Testing (NDT) (Eddy Current, Ultrasonic, Dye Penetrant,
+X-Ray), mandatory Airworthiness Directives (ADs), and MEL dispatch rules. Per NTSB Vehicle
+Recorder Division specifications, Flight Data Recorders (FDR) log ARINC 717 streams at 128+
+12-bit words per second across synchronized 4-second subframes (recording pressure
+altitude at 29.92 inHg, airspeed, and control-surface deflections) alongside Cockpit Voice
+Recorders (CVRs).
+Chapter 13 · Global Governance: ICAO Annexes, FAA & EASA
+Frameworks
+International civil aviation operates under the 1944 Chicago Convention (ICAO Doc 7300) and
+its 19 Technical Annexes, harmonized regionally by the FAA (14 CFR) and EASA (CS-25 / Part-
+145):
+ICAO Annex Domain Core Global Standard
+Annex 1 & 2 Licensing & Rules of the Air Pilot/mechanic medical & skill standards; VFR/IFR
+right-of-way rules.
+Annex 6 & 8 Operations & Airworthiness Commercial flight safety, MELs, FDR/CVR
+carriage, and aircraft type design standards.
+
+===== PAGE BREAK =====
+
+Page 14 of 15The Complete Treatise & Encyclopedia of Aviation
+ICAO Annex Domain Core Global Standard
+Annex 10 & 11 Comms & Air Traffic Services VHF/ILS/GNSS/ADS-B signal specs and ATC
+airspace separation (Doc 4444 PANS-ATM).
+Annex 13 & 19 Investigation & Safety Mgmt Blame-free accident investigation protocols and
+Safety Management Systems (SMS).
+Chapter 14 · Military, Stealth, Unmanned (UAS) & Future
+Sustainable Aviation
+Stealth, Vectoring & Carrier Ops
+Stealth jets (F-22, F-35, B-2) align edges,
+shield inlets in S-ducts, and apply Radar-
+Absorbent Material (RAM). Carrier jets use
+CATOBAR catapults/arresting hooks or STOVL
+lift fans, plus aerial refueling (boom vs. probe-
+and-drogue).
+UAS & Sustainable Flight
+Satellite-linked UAS (MQ-9) and autonomous
+drones operate BLOS. Next-gen civil flight
+pursues net-zero via Sustainable Aviation
+Fuel (SAF), hybrid-electric regional planes,
+eVTOL air taxis, cryogenic liquid H2, and low-
+boom supersonics (NASA X-59).
+Chapter 15 · Aviation World Records & Engineering
+Milestones
+Record / Milestone Aircraft Verified Figure Engineering
+Significance
+Fastest Air-
+Breathing Jet
+Lockheed SR-71A
+Blackbird
+ km/h ( mph) Official FAI speed
+record (1976); titanium
+airframe & J58
+turboramjets.
+Fastest Crewed
+Rocket Plane
+North American X-
+15A-2
+Mach  ( km/h) Hypersonic
+atmospheric flight
+(1967) above 354,000
+ft.
+Heaviest & Highest
+Payload
+Antonov An-225
+Mriya
+ kg MTOW Six-engine strategic
+airlifter; 253,820 kg
+payload record.
+Widest Wingspan Stratolaunch Roc  m ( ft) Twin-fuselage air-
+launch carrier aircraft
+with six PW4056s.
+
+===== PAGE BREAK =====
+
+Page 15 of 15The Complete Treatise & Encyclopedia of Aviation
+Record / Milestone Aircraft Verified Figure Engineering
+Significance
+Most-Produced
+Aircraft
+Cessna 172 Skyhawk + built Backbone of global civil
+flight training since
+1956.
+Sources & Authoritative Repositories
+ MIT OpenCourseWare — 16.100 Aerodynamics: https://ocw.mit.edu/courses/16-100-
+aerodynamics-fall-2005/pages/lecture-notes/
+ MIT OpenCourseWare — 16.333 Aircraft Stability & Control: https://ocw.mit.edu/courses/16-
+333-aircraft-stability-and-control-fall-2004/pages/lecture-notes/
+ MIT OpenCourseWare — 16.001 / 16.01 Unified Engineering (Breguet Range & Propulsion):
+https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-
+2021/mit16_001_f21_lec_driver.pdf &
+https://ocw.mit.edu/ans7870/16/16.unified/propulsionS04/UnifiedPropulsion4/UnifiedPropulsion
+4.htm
+ MIT OpenCourseWare — 16.06 Principles of Automatic Control (Short-Period & Phugoid):
+https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-
+2012/c461316140b558c7c15c8173b9d36cd5_MIT16_06F12_Lecture_15.pdf
+ ICAO — Airworthiness & Chicago Convention Annexes: https://www.icao.int/airworthiness-
+aircraft & https://www.icao.int/sites/default/files/safety/CAPSCA/PublishingImages/Pages/ICAO-
+SARPs-%28Annexes-and-PANS%29/Annex%206.pdf
+ EASA & SKYbrary — CS-25 Large Aeroplanes & Wake Turbulence (SIB 2017-10R1):
+https://www.easa.europa.eu/en/document-library/certification-specifications/group/cs-25-
+large-aeroplanes & https://skybrary.aero/sites/default/files/bookshelf/6120.pdf
+ NTSB — Vehicle Recorder Division (ARINC 717 FDR Factual Report):
+https://data.ntsb.gov/Docket/Document/docBLOB?
+ID=18959260&FileExtension=pdf&FileName=DCA25MA108_CRJ_FDR_Addendum_Hearing-
+Rel.pdf
+ FAA — PHAK (FAA-H-8083-25C), Aviation Weather Handbook (FAA-H-8083-28A), AIM & 14
+CFR Part 25: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak,
+https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28A_FAA_Web.pdf &
+https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-C
+ NASA Glenn Research Center — Four Forces & Turbofan Engines:
+https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/ &
+https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html
+ The Almanac — FAI Aviation Records (1903–2026): https://airmuseums.co.uk/numbers/records

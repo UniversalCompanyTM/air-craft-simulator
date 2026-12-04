@@ -20,6 +20,7 @@
       "@aircraft/avdb": ["../../packages/avdb/src/index.ts"],
       "@aircraft/terrain": ["../../packages/terrain/src/index.ts"],
       "@aircraft/copilot": ["../../packages/copilot/src/index.ts"],
+      "@aircraft/registry": ["../../packages/registry/src/index.ts"],
       "@aircraft/shared": ["../../packages/shared/src/index.ts"],
       "@/*": ["./src/*"]
     }

@@ -94,10 +94,10 @@ app.get('/certificates/templates', (_req, res) => res.json(CERTIFICATE_TEMPLATES
 // ---- Multiplayer airspace ----
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin: '*' } });
-const { getRoomOccupancy } = registerAirspaceNio(io);
+const { getRoomOccupancy, getMembers } = registerAirspaceNio(io);
 app.get('/airspace/rooms', (req, res) => {
   const roomId = String(req.query.room ?? '');
-  res.json({ roomId, occupants: getRoomOccupancy(roomId) });
+  res.json({ roomId, occupants: getRoomOccupancy(roomId), members: getMembers(roomId) });
 });
 
 server.listen(PORT, () => {

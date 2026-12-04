@@ -4,8 +4,9 @@ import { Hangar } from './components/Hangar';
 import { Cockpit } from './components/Cockpit';
 import { Academy } from './components/Academy';
 import { RoutePlanner } from './components/RoutePlanner';
+import { FleetTimeline } from './components/FleetTimeline';
 
-type Route = 'hangar' | 'cockpit' | 'academy' | 'routes';
+type Route = 'hangar' | 'cockpit' | 'academy' | 'routes' | 'fleet';
 
 export default function App() {
   const [route, setRoute] = useState<Route>('hangar');
@@ -38,6 +39,9 @@ export default function App() {
           <button className={route === 'routes' ? 'active' : ''} onClick={() => nav('routes')}>
             Routes
           </button>
+          <button className={route === 'fleet' ? 'active' : ''} onClick={() => nav('fleet')}>
+            Fleet
+          </button>
           <button className={route === 'academy' ? 'active' : ''} onClick={() => nav('academy')}>
             Academy
           </button>
@@ -61,6 +65,7 @@ export default function App() {
         {route === 'hangar' && <Hangar onFly={(id) => { setActiveSpecId(id); setRoute('cockpit'); }} />}
         {route === 'cockpit' && activeSpecId && <Cockpit specId={activeSpecId} onBack={() => setRoute('hangar')} />}
         {route === 'routes' && <RoutePlanner />}
+        {route === 'fleet' && <FleetTimeline />}
         {route === 'academy' && <Academy />}
       </main>
     </div>

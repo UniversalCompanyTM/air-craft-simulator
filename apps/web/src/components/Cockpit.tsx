@@ -7,6 +7,8 @@ import { AttitudeIndicator } from './instruments/AttitudeIndicator';
 import { AirspeedTape } from './instruments/AirspeedTape';
 import { AltimeterTape } from './instruments/AltimeterTape';
 import { CopilotPanel } from './CopilotPanel';
+import { WorldView } from './WorldView';
+import { useAuthStore } from '../store/auth.store';
 
 const SCENARIOS: Array<{ id: EmergencyKind; label: string }> = [
   { id: 'none', label: 'Clean air' },
@@ -88,6 +90,31 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
 
   // Emergency scenario the copilot is reacting to.
   const [emergency, setEmergency] = useState<EmergencyKind>('none');
+  const [showWorld, setShowWorld] = useState(false);
+  const authProfile = useAuthStore((s) => s.profile);
+  const uid = authProfile?.uid ?? 'guest-pilot';
+
+  // Local state publisher for the shared world.
+  const localStateForWorld = () => {
+    if (!telemetry) return null;
+    return {
+      sessionId: 'world',
+      aircraftId: specId,
+      position: telemetry.position,
+      attitude: telemetry.attitude,
+      velocityBody: telemetry.velocityBody,
+      trueAirspeed: telemetry.trueAirspeed,
+      altitudeMSL: telemetry.altitudeMSL,
+    };
+  };
+  const worldControls = {
+    throttle,
+    elevator: touch.pitch,
+    aileron: touch.roll,
+    rudder: 0,
+    flaps: 0,
+    gear: 0,
+  };
 
   // Build a CopilotTelemetry from the live sim telemetry for the copilot.
   const copilotTelemetry: CopilotTelemetry | null = telemetry
@@ -193,7 +220,22 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
       <div className="cockpit-controls">
         <button className="ctrl-btn" onClick={onBack}>◀ Back</button>
         <button className="ctrl-btn" onClick={reset}>Reset</button>
+        <button className="ctrl-btn" onClick={() => setShowWorld((v) => !v)}>
+          {showWorld ? 'Hide World' : 'Shared World'}
+        </button>
       </div>
+
+      {showWorld && (
+        <div className="world-panel">
+          <WorldView
+            uid={uid}
+            aircraftId={specId}
+            role="pilot"
+            localState={localStateForWorld}
+            localControls={worldControls}
+          />
+        </div>
+      )}
 
       <p className="cockpit-hint">
         Drag to steer · WASD/arrow keys · throttle · pick a scenario to test your emergency response

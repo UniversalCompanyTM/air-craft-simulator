@@ -966,6 +966,355 @@ body {
   background: rgba(255, 92, 92, 0.12);
 }
 
+/* ---------- Fleet Timeline ---------- */
+.fleet-hero h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.fleet-hero p {
+  color: var(--text-dim);
+  max-width: 740px;
+  line-height: 1.6;
+}
+
+.fleet-controls {
+  display: flex;
+  gap: 12px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+
+.fleet-search,
+.fleet-controls select {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.fleet-search {
+  flex: 1;
+  min-width: 220px;
+}
+
+.fleet-era {
+  margin: 28px 0;
+}
+
+.fleet-era-label {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.fleet-card {
+  background: linear-gradient(160deg, var(--bg-card), var(--bg-panel));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  text-align: left;
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.fleet-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.fleet-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fleet-year {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.fleet-arch {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-dim);
+}
+
+.fleet-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.fleet-maker {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.fleet-card p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.fleet-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.fleet-tag {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--bg-deep);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.fleet-tag.mission {
+  color: var(--gold);
+}
+
+.fleet-milestone {
+  font-size: 0.72rem;
+  color: var(--gold);
+}
+
+.fleet-detail-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 100;
+  backdrop-filter: blur(4px);
+}
+
+.fleet-detail {
+  width: min(520px, 100%);
+  height: 100%;
+  overflow: auto;
+  background: var(--bg-panel);
+  border-left: 1px solid var(--line);
+  padding: 28px;
+  position: relative;
+}
+
+.fleet-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--text);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.3rem;
+}
+
+.fleet-detail-year {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.fleet-detail h2 {
+  margin: 4px 0;
+  font-size: 1.8rem;
+}
+
+.fleet-detail-maker {
+  color: var(--text-dim);
+}
+
+.fleet-detail-blurb {
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.fleet-detail-milestone {
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.fleet-detail h3 {
+  margin-top: 24px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.fleet-detail-line {
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.fleet-spec-grid {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 8px 12px;
+  margin: 12px 0;
+}
+
+.fleet-spec-grid dt {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.fleet-spec-grid dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.fleet-detail-list {
+  color: var(--text-dim);
+  line-height: 1.8;
+  padding-left: 20px;
+}
+
+.fleet-detail-abilities {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.fleet-detail-flyable {
+  margin-top: 24px;
+  color: var(--ok);
+  font-weight: 700;
+  border: 1px solid var(--ok);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* ---------- Shared World / multiplayer ---------- */
+.world-panel {
+  position: absolute;
+  top: 60px;
+  right: 16px;
+  width: 360px;
+  max-height: 70%;
+  overflow: auto;
+  z-index: 20;
+}
+
+.world-view {
+  background: rgba(10, 14, 26, 0.94);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  font-size: 0.85rem;
+}
+
+.world-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.world-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.world-status.online { color: var(--ok); }
+.world-status.offline { color: var(--text-dim); }
+
+.world-map canvas {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.world-map-caption {
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  margin: 4px 0;
+}
+
+.world-view h3 {
+  margin: 14px 0 6px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.muted { color: var(--text-dim); }
+
+.roster-row {
+  display: flex;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.roster-role { color: var(--gold); }
+
+.chat-log {
+  max-height: 120px;
+  overflow: auto;
+  color: var(--text-dim);
+}
+
+.world-chat form {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.world-chat input {
+  flex: 1;
+  background: var(--bg-deep);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.world-chat button,
+.world-copilot button {
+  background: var(--accent);
+  color: #06202a;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.world-copilot label {
+  display: block;
+  margin: 6px 0;
+  color: var(--text-dim);
+}
+
 @media (max-width: 640px) {
   .app-header {
     flex-wrap: wrap;

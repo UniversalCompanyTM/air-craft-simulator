@@ -10,6 +10,7 @@ export default defineConfig({
       '@aircraft/avdb': fileURLToPath(new URL('../../packages/avdb/src/index.ts', import.meta.url)),
       '@aircraft/terrain': fileURLToPath(new URL('../../packages/terrain/src/index.ts', import.meta.url)),
       '@aircraft/copilot': fileURLToPath(new URL('../../packages/copilot/src/index.ts', import.meta.url)),
+      '@aircraft/registry': fileURLToPath(new URL('../../packages/registry/src/index.ts', import.meta.url)),
       '@aircraft/shared': fileURLToPath(new URL('../../packages/shared/src/index.ts', import.meta.url)),
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },

@@ -1,0 +1,13 @@
+{
+  "name": "@aircraft/registry",
+  "version": "0.1.0",
+  "description": "Historical aircraft registry: year-by-year catalog from 1903 (Wright Flyer) to modern, with architecture taxonomy, specs, and era classification.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {}
+}
