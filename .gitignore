@@ -28,4 +28,3 @@ yarn-error.log*
 Thumbs.db
 
 # temp (CI workflow moved aside for scoped push)
-*.bak
