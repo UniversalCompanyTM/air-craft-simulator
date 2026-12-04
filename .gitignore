@@ -9,12 +9,11 @@ build/
 # Capacitor
 .capacitor/
 
-# Android native project: keep the source, ignore generated build + local state
+# Android native project: keep the source + gradle wrapper, ignore generated build + local state
 android/.gradle/
 android/build/
 android/app/build/
 android/local.properties
-android/gradle/wrapper/gradle-wrapper.jar
 
 # Local environment (keep the template; never commit real keys)
 .env
