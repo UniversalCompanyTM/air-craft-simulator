@@ -7,6 +7,7 @@ interface Props {
   role: 'pilot' | 'co-pilot';
   localState: (() => Omit<PeerState, 'ownerUid'> | null) | null;
   localControls?: Controls;
+  onPeers?: (peers: PeerState[]) => void;
 }
 
 /**
@@ -14,7 +15,7 @@ interface Props {
  * Shows every aircraft currently flying in the shared airspace, the roster,
  * live chat, and when acting as co-pilot, controls to steer the shared plane.
  */
-export function WorldView({ uid, aircraftId, role, localState, localControls }: Props) {
+export function WorldView({ uid, aircraftId, role, localState, localControls, onPeers }: Props) {
   const [roomId] = useState('world');
   const [chatText, setChatText] = useState('');
   const air = useAirspace(roomId, uid, aircraftId, role);
@@ -29,6 +30,12 @@ export function WorldView({ uid, aircraftId, role, localState, localControls }: 
   }, [localState, air.sendState]);
 
   const peers = Object.values(air.peers);
+  const peerSignature = peers.map((p) => `${p.aircraftId}:${p.position.x.toFixed(1)}:${p.position.y.toFixed(1)}:${p.position.z.toFixed(1)}`).join('|');
+
+  useEffect(() => {
+    onPeers?.(Object.values(air.peers));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [peerSignature, onPeers]);
 
   return (
     <section className="world-view">

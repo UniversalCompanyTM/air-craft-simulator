@@ -100,7 +100,8 @@ describe('Historical aircraft registry', () => {
   it('covers every technology era and has curated iconic specifics', () => {
     const eras = new Set(DOSSIERS.map((d) => d.eraContext.label));
     expect(eras.size).toBe(Object.keys(ERA_TECH).length);
-    expect(Object.keys(SPECIFICS).length).toBeGreaterThanOrEqual(10);
+    expect(Object.keys(SPECIFICS).length).toBeGreaterThanOrEqual(398);
+    expect(DOSSIERS.every((d) => Boolean(SPECIFICS[d.id]))).toBe(true);
     const wright = DOSSIERS.find((d) => d.id === 'wright-flyer-i')!;
     expect(wright.records).toContain('12 seconds');
     const sr71 = DOSSIERS.find((d) => d.name.includes('SR-71'))!;

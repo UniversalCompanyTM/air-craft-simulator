@@ -10,6 +10,7 @@ import { AirspeedTape } from './instruments/AirspeedTape';
 import { AltimeterTape } from './instruments/AltimeterTape';
 import { CopilotPanel } from './CopilotPanel';
 import { WorldView } from './WorldView';
+import type { PeerState } from '../lib/airspace';
 import { useAuthStore } from '../store/auth.store';
 
 const SCENARIOS: Array<{ id: EmergencyKind; label: string }> = [
@@ -46,7 +47,7 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
   // Mount the 3D scene onto the canvas.
   useEffect(() => {
     if (!canvasRef.current) return;
-    const scene = new FlightScene(canvasRef.current, modelDescriptor);
+    const scene = new FlightScene(canvasRef.current, modelDescriptor, specId);
     sceneRef.current = scene;
     return () => {
       scene.dispose();
@@ -54,7 +55,7 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
     };
   }, [modelDescriptor]);
 
-  // Forward telemetry to the renderer each frame.
+  // Forward telemetry + peer aircraft to the renderer each frame.
   useEffect(() => {
     if (sceneRef.current && telemetry) sceneRef.current.update(telemetry);
   }, [telemetry]);
@@ -98,7 +99,13 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
   // Emergency scenario the copilot is reacting to.
   const [emergency, setEmergency] = useState<EmergencyKind>('none');
   const [showWorld, setShowWorld] = useState(false);
+  const [peers, setPeers] = useState<PeerState[]>([]);
   const authProfile = useAuthStore((s) => s.profile);
+
+  // Render other players' aircraft in the shared 3D sky.
+  useEffect(() => {
+    sceneRef.current?.setPeers(peers);
+  }, [peers]);
   const uid = authProfile?.uid ?? 'guest-pilot';
 
   // Local state publisher for the shared world.
@@ -232,17 +239,16 @@ export function Cockpit({ specId, onBack }: CockpitProps) {
         </button>
       </div>
 
-      {showWorld && (
-        <div className="world-panel">
-          <WorldView
-            uid={uid}
-            aircraftId={specId}
-            role="pilot"
-            localState={localStateForWorld}
-            localControls={worldControls}
-          />
-        </div>
-      )}
+      <div className={showWorld ? 'world-panel' : 'world-panel hidden'}>
+        <WorldView
+          uid={uid}
+          aircraftId={specId}
+          role="pilot"
+          localState={localStateForWorld}
+          localControls={worldControls}
+          onPeers={setPeers}
+        />
+      </div>
 
       <p className="cockpit-hint">
         Drag to steer · WASD/arrow keys · throttle · pick a scenario to test your emergency response

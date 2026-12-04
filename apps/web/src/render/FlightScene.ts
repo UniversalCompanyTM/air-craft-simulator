@@ -9,7 +9,9 @@
 
 import * as THREE from 'three';
 import type { Telemetry } from '../store/simulation.store';
+import type { PeerState } from '../lib/airspace';
 import { buildAircraftModel, disposeModel } from './AircraftModel';
+import { buildHeroModel, isHeroAircraft } from './HeroModels';
 import type { ModelDescriptor } from '@aircraft/registry';
 import {
   createProceduralTerrain,
@@ -24,11 +26,13 @@ export class FlightScene {
   private scene: THREE.Scene;
   private camera: THREE.PerspectiveCamera;
   private aircraftGroup: THREE.Group;
+  private peerGroup: THREE.Group;
+  private peerModels = new Map<string, THREE.Group>();
   private terrainLayer: TerrainLayer | null = null;
   private rafId = 0;
   private lastTelemetry: Telemetry | null = null;
 
-  constructor(canvas: HTMLCanvasElement, model?: ModelDescriptor) {
+  constructor(canvas: HTMLCanvasElement, model?: ModelDescriptor, aircraftId?: string) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.setSize(canvas.clientWidth, canvas.clientHeight);
@@ -68,8 +72,12 @@ export class FlightScene {
     this.scene.add(runway);
 
     // Aircraft placeholder — a simple stylized airframe to orient the pilot.
-    this.aircraftGroup = model ? buildAircraftModel(model) : this.buildAircraft();
+    const hero = aircraftId && isHeroAircraft(aircraftId) ? buildHeroModel(aircraftId) : null;
+    this.aircraftGroup = hero ?? (model ? buildAircraftModel(model) : this.buildAircraft());
     this.scene.add(this.aircraftGroup);
+    this.peerGroup = new THREE.Group();
+    this.peerGroup.name = 'peer-aircraft';
+    this.scene.add(this.peerGroup);
 
     this.rafId = requestAnimationFrame(this.loop);
   }
@@ -144,6 +152,45 @@ export class FlightScene {
     return this.terrainLayer?.heightAt(lat, lon) ?? null;
   }
 
+  /**
+   * Synchronise other players' aircraft in the shared world. Each peer gets a
+   * small 3D aircraft marker positioned from its network telemetry.
+   */
+  setPeers(peers: PeerState[]): void {
+    const seen = new Set<string>();
+    for (const p of peers) {
+      seen.add(p.aircraftId);
+      let obj = this.peerModels.get(p.aircraftId);
+      if (!obj) {
+        obj = buildAircraftModel({
+          kind: 'tube-and-wing', wingCount: 2, engineCount: 2, wheels: true, hull: false,
+          spanM: 10, lengthM: 8, heightM: 3,
+        });
+        obj.scale.setScalar(0.35);
+        // Distinct colour so peers are easy to spot.
+        obj.traverse((o) => {
+          const m = o as THREE.Mesh;
+          if (m.material && !Array.isArray(m.material)) {
+            (m.material as THREE.MeshStandardMaterial).color?.setHex(0x4be07c);
+          }
+        });
+        this.peerModels.set(p.aircraftId, obj);
+        this.peerGroup.add(obj);
+      }
+      // Network positions are local ENU meters; place relative to our aircraft.
+      obj.position.set(p.position.x, p.position.y, p.position.z);
+      obj.quaternion.set(p.attitude.x, p.attitude.y, p.attitude.z, p.attitude.w);
+    }
+    // Remove peers that left the world.
+    for (const [id, obj] of this.peerModels) {
+      if (!seen.has(id)) {
+        this.peerGroup.remove(obj);
+        disposeModel(obj);
+        this.peerModels.delete(id);
+      }
+    }
+  }
+
   /** Feed the latest physics telemetry into the renderer. */
   update(telemetry: Telemetry) {
     this.lastTelemetry = telemetry;
@@ -159,6 +206,8 @@ export class FlightScene {
     cancelAnimationFrame(this.rafId);
     this.renderer.dispose();
     this.terrainLayer?.dispose();
+    for (const obj of this.peerModels.values()) disposeModel(obj);
+    this.peerModels.clear();
     this.scene.traverse((o) => {
       if ((o as THREE.Mesh).geometry) (o as THREE.Mesh).geometry.dispose();
       const m = (o as THREE.Mesh).material as THREE.Material | undefined;

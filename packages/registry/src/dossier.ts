@@ -10,6 +10,7 @@
  */
 
 import type { RegistryTuple } from './fleet1903';
+import { SPECIFICS_398 } from './specifics398';
 import { archetypeFor, type Archetype } from './archetypes';
 import type { DerivedAircraft } from './derive';
 
@@ -90,8 +91,8 @@ export const ERA_TECH: Record<string, EraTech> = {
   },
 };
 
-/** Curated, hand-researched specifics for landmark aircraft. */
-export const SPECIFICS: Record<string, Partial<DossierSections>> = {
+/** Hand-researched specifics for landmark aircraft (these take precedence). */
+export const CURATED_ICONIC: Record<string, Partial<DossierSections>> = {
   'wright-flyer-i': {
     designNotes: 'Wing-warping linked to the hip cradle; 12 hp four-cylinder engine built in the Wright bicycle shop; chains drove two pusher propellers.',
     records: 'First sustained, controlled powered flight: 12 seconds, 120 ft (36.5 m) at Kitty Hawk, 17 Dec 1903.',
@@ -137,6 +138,15 @@ export const SPECIFICS: Record<string, Partial<DossierSections>> = {
     designNotes: 'Long pointed nose and tailored wing shape to spread shock waves into a quiet thump rather than a sonic boom.',
     records: 'First flight 2025; Mach 1.1 quiet-overflight validation 2026.',
   },
+};
+
+/**
+ * Full specifics map: generated aircraft-specific notes for all 398, with the
+ * 10 hand-researched iconic entries overlaid on top.
+ */
+export const SPECIFICS: Record<string, Partial<DossierSections>> = {
+  ...SPECIFICS_398,
+  ...CURATED_ICONIC,
 };
 
 export interface DossierSections {

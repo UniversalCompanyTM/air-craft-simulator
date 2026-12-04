@@ -1223,6 +1223,10 @@ body {
   z-index: 20;
 }
 
+.world-panel.hidden {
+  display: none;
+}
+
 .world-view {
   background: rgba(10, 14, 26, 0.94);
   border: 1px solid var(--line);

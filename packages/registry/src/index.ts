@@ -11,6 +11,7 @@ export * from './fleet1903';
 export * from './fleet398';
 export * from './archetypes';
 export * from './dossier';
+export * from './specifics398';
 export * from './derive';
 
 import { AIRCRAFT } from './data';
