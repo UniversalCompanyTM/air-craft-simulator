@@ -1,0 +1,15 @@
+{
+  "name": "@aircraft/physics",
+  "version": "0.1.0",
+  "description": "6-DOF flight dynamics, aerodynamics, and International Standard Atmosphere for Air Craft.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "dev": "tsc --watch --noEmit",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

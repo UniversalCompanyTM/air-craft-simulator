@@ -1,0 +1,12 @@
+{
+  "name": "@aircraft/terrain",
+  "version": "0.1.0",
+  "description": "Real-world terrain streaming for Air Craft: Google Photorealistic 3D Tiles + fallback procedural terrain.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {}
+}

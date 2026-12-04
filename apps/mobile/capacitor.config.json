@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/@capacitor/cli/dist/cli-schema.json",
+  "appId": "io.aircraft.app",
+  "appName": "Air Craft",
+  "webDir": "../web/dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1000,
+      "backgroundColor": "#0a0e1a"
+    }
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "aircraft",
+  "version": "0.1.0",
+  "description": "Air Craft — a mobile-first, server-backed aviation simulator with formal certifications, AI copilot, and multiplayer.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @aircraft/web",
+    "dev:server": "npm run dev --workspace @aircraft/server",
+    "dev:physics": "npm run dev --workspace @aircraft/physics",
+    "build:web": "npm run build --workspace @aircraft/web",
+    "build:server": "npm run build --workspace @aircraft/server",
+    "sync:android": "npm run sync --workspace @aircraft/web",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "protobufjs@7.6.6": true,
+    "esbuild@0.28.2": true
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/splash-screen": "^6.0.2"
+  }
+}

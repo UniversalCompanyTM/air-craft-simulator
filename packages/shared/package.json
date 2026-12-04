@@ -1,0 +1,13 @@
+{
+  "name": "@aircraft/shared",
+  "version": "0.1.0",
+  "description": "Shared TypeScript types and contracts for the Air Craft ecosystem.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

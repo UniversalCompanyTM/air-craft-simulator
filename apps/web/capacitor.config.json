@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/@capacitor/cli/dist/cli-schema.json",
+  "appId": "com.universalcompany.aircraft",
+  "appName": "Air Craft",
+  "webDir": "dist",
+  "backgroundColor": "#0a0e1a",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0a0e1a",
+      "showSplashScreen": true,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    }
+  },
+  "android": {
+    "backgroundColor": "#0a0e1a",
+    "allowMixedContent": true,
+    "androidSpecific": {
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}

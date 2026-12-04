@@ -1,0 +1,19 @@
+{
+  "name": "@aircraft/mobile",
+  "version": "0.1.0",
+  "description": "Air Craft native Android/iOS shell. The Capacitor android project lives in apps/web/android (builds from the web bundle); this package holds the iOS/native tooling and the publish workflow.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync:android": "cd ..\\web && npx cap sync android",
+    "build:apk": "cd ..\\web && npx vite build && npx cap sync android && cd android && gradlew.bat assembleDebug",
+    "open:android": "cd ..\\web && npx cap open android",
+    "build:ios": "cd ..\\web && npx vite build && npx cap sync ios && npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2"
+  }
+}

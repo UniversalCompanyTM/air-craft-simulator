@@ -1,0 +1,13 @@
+{
+  "name": "@aircraft/copilot",
+  "version": "0.1.0",
+  "description": "AI ATC copilot: emergency scenario engine, startle detection, and URP reset-mode coaching.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {}
+}

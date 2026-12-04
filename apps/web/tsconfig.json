@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "types": ["vite/client"],
+    "paths": {
+      "@aircraft/physics": ["../../packages/physics/src/index.ts"],
+      "@aircraft/avdb": ["../../packages/avdb/src/index.ts"],
+      "@aircraft/terrain": ["../../packages/terrain/src/index.ts"],
+      "@aircraft/copilot": ["../../packages/copilot/src/index.ts"],
+      "@aircraft/shared": ["../../packages/shared/src/index.ts"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["vite.config.ts", "node_modules"]
+}
