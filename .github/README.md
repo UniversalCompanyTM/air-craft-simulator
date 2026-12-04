@@ -1,0 +1,1 @@
+Air Craft — CI lives in .github/workflows (added via API).
